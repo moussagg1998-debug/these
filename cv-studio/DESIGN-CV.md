@@ -161,6 +161,7 @@ Un fichier par client. Exemple complet : [`exemples/exemple.json`](exemples/exem
   "qualites": ["…"],
   "logiciels": ["Word", "Excel"],
   "informatiqueAGauche": true,       // facultatif (modèle elegant) : logiciels dans la colonne sombre
+  "languesAGauche": true,            // facultatif (modèle elegant) : langues dans la colonne sombre
   "langues": [{ "nom": "Français", "niveau": "Courant", "score": 85 }],  // score facultatif (0-100)
   "interets": ["…"],
   "experiences": [{

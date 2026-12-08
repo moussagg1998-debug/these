@@ -27,6 +27,14 @@ module.exports = function elegant(d, photo, fs) {
     side.push(`<section><h3>Qualités</h3>${list(d.qualites, 'dots')}</section>`);
   if (d.interets?.length)
     side.push(`<section><h3>Centres d'intérêt</h3>${list(d.interets, 'dots')}</section>`);
+  // Option : « languesAGauche »: true place les langues dans la colonne sombre.
+  if (d.languesAGauche && d.langues?.length)
+    side.push(
+      `<section><h3>Langues</h3>${list(
+        d.langues.map((l) => `${l.nom} : ${l.niveau}`),
+        'dots',
+      )}</section>`,
+    );
   // Option : « informatiqueAGauche »: true place les logiciels dans la colonne sombre.
   if (d.informatiqueAGauche && d.logiciels?.length)
     side.push(`<section><h3>Informatique</h3>${list(d.logiciels, 'dots')}</section>`);
@@ -60,7 +68,7 @@ module.exports = function elegant(d, photo, fs) {
         .join('')}</div></section>`,
     );
   const extra = [];
-  if (d.langues?.length)
+  if (!d.languesAGauche && d.langues?.length)
     extra.push(
       `<div class="edu"><span class="ring">${icon('lang')}</span><div><b>Langues</b>${list(
         d.langues.map((l) => `${l.nom} : ${l.niveau}`),
