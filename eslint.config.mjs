@@ -53,4 +53,11 @@ export default tseslint.config(
       '@typescript-eslint/no-require-imports': 'off',
     },
   },
+  {
+    // CV Studio: Node.js CommonJS scripts; generate.js also runs code in the
+    // Playwright page (document).
+    files: ['cv-studio/**/*.js'],
+    languageOptions: { sourceType: 'commonjs', globals: { ...globals.browser } },
+    rules: { '@typescript-eslint/no-require-imports': 'off' },
+  },
 );
