@@ -27,6 +27,9 @@ module.exports = function elegant(d, photo, fs) {
     side.push(`<section><h3>Qualités</h3>${list(d.qualites, 'dots')}</section>`);
   if (d.interets?.length)
     side.push(`<section><h3>Centres d'intérêt</h3>${list(d.interets, 'dots')}</section>`);
+  // Option : « informatiqueAGauche »: true place les logiciels dans la colonne sombre.
+  if (d.informatiqueAGauche && d.logiciels?.length)
+    side.push(`<section><h3>Informatique</h3>${list(d.logiciels, 'dots')}</section>`);
 
   const main = [];
   for (const g of groupExperiences(d)) {
@@ -63,7 +66,7 @@ module.exports = function elegant(d, photo, fs) {
         d.langues.map((l) => `${l.nom} : ${l.niveau}`),
       )}</div></div>`,
     );
-  if (d.logiciels?.length)
+  if (!d.informatiqueAGauche && d.logiciels?.length)
     extra.push(
       `<div class="edu"><span class="ring">${icon('monitor')}</span><div><b>Informatique</b>${list([
         d.logiciels.join(', '),

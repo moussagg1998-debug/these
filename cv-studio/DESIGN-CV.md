@@ -160,6 +160,7 @@ Un fichier par client. Exemple complet : [`exemples/exemple.json`](exemples/exem
   "competences": ["…", { "nom": "Excel", "score": 80 }],  // texte, ou nom + score (barres dans vague/ocean)
   "qualites": ["…"],
   "logiciels": ["Word", "Excel"],
+  "informatiqueAGauche": true,       // facultatif (modèle elegant) : logiciels dans la colonne sombre
   "langues": [{ "nom": "Français", "niveau": "Courant", "score": 85 }],  // score facultatif (0-100)
   "interets": ["…"],
   "experiences": [{
