@@ -1,0 +1,67 @@
+{
+  "modele": "elegant",
+  "prenom": "Mariama",
+  "nom": "SARR",
+  "titre": "Assistante administrative",
+  "photo": null,
+  "profil": "Assistante administrative organisée et souriante, avec 4 ans d'expérience dans l'accueil, la gestion du courrier et le suivi des dossiers. Reconnue pour ma rigueur et mon sens du service, je souhaite rejoindre une entreprise dynamique où je pourrai mettre à profit mes compétences relationnelles.",
+  "contact": {
+    "telephone": "+221 77 000 00 00",
+    "email": "mariama.sarr@email.com",
+    "adresse": "Liberté 6, Dakar",
+    "linkedin": "linkedin.com/in/mariama-sarr"
+  },
+  "competences": [
+    "Accueil physique et téléphonique",
+    "Gestion de l'agenda et des rendez-vous",
+    "Rédaction de courriers et de comptes rendus",
+    "Classement et archivage",
+    "Suivi des factures et des devis",
+    "Organisation de réunions"
+  ],
+  "qualites": ["Souriante et avenante", "Rigoureuse", "Discrète", "Sens des priorités"],
+  "logiciels": ["Word", "Excel", "Outlook", "Google Drive"],
+  "langues": [
+    { "nom": "Français", "niveau": "Courant" },
+    { "nom": "Wolof", "niveau": "Langue maternelle" },
+    { "nom": "Anglais", "niveau": "Intermédiaire (B1)" }
+  ],
+  "interets": ["Bénévolat associatif", "Cuisine", "Lecture"],
+  "experiences": [
+    {
+      "poste": "Assistante administrative",
+      "entreprise": "Agence immobilière",
+      "lieu": "Dakar Plateau",
+      "dates": "Mars 2023 – aujourd'hui",
+      "taches": [
+        "Accueil des clients et prise de rendez-vous pour les visites",
+        "Rédaction des contrats de bail et suivi des dossiers locataires",
+        "Suivi des encaissements de loyers et relances"
+      ],
+      "resultat": "Retards de paiement réduits de 30 % grâce à un tableau de relance"
+    },
+    {
+      "poste": "Hôtesse d'accueil",
+      "entreprise": "Hôtel d'affaires",
+      "lieu": "Almadies, Dakar",
+      "dates": "Janv. 2021 – Févr. 2023",
+      "taches": [
+        "Accueil et orientation des clients et des visiteurs",
+        "Gestion du standard téléphonique (plus de 80 appels par jour)",
+        "Réservation des salles de réunion et des navettes"
+      ]
+    },
+    {
+      "poste": "Secrétaire (stage)",
+      "entreprise": "Cabinet médical",
+      "lieu": "Mermoz, Dakar",
+      "dates": "Juin – Août 2020",
+      "taches": ["Accueil des patients et gestion des rendez-vous", "Tenue des dossiers patients et du courrier"]
+    }
+  ],
+  "formation": [
+    { "diplome": "BTS Assistanat de direction", "etablissement": "Institut de formation", "lieu": "Dakar", "dates": "2018 – 2020" },
+    { "diplome": "Baccalauréat série L2", "etablissement": "Lycée", "lieu": "Dakar", "dates": "2018", "mention": "Assez bien" }
+  ],
+  "references": [{ "nom": "M. Ousmane Fall", "fonction": "Directeur d'agence", "telephone": "+221 77 000 00 01" }]
+}

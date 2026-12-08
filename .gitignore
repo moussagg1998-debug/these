@@ -21,3 +21,6 @@ next-env.d.ts
 amp
 node-compile-cache/
 
+
+# CV Studio — dossiers clients (données personnelles, ne jamais committer)
+cv-studio/clients/
