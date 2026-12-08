@@ -1,6 +1,6 @@
 ---
 name: cv-studio
-description: Use when the user asks to create, redo, restyle or fix a CV / curriculum vitae / résumé for a client (or themselves), or to make a cover letter look consistent with a CV. Triggers — "fais un CV", "j'ai un client qui veut un CV", "refais le CV", "change le modèle / la couleur du CV", "CV pour …". Produces 1-page A4 PDFs in 3 designer styles (elegant, corporate, dynamique) from a JSON file.
+description: Use when the user asks to create, redo, restyle or fix a CV / curriculum vitae / résumé for a client (or themselves), or to make a cover letter look consistent with a CV. Triggers — "fais un CV", "j'ai un client qui veut un CV", "refais le CV", "change le modèle / la couleur du CV", "CV pour …". Produces 1-page A4 PDFs in 6 designer styles (elegant, corporate, dynamique, vague, prestige, ocean) from a JSON file.
 ---
 
 # CV Studio

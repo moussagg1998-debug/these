@@ -32,6 +32,15 @@ const PATHS = {
   zap: '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>',
   check: '<polyline points="20 6 9 17 4 12"/>',
   lang: '<path d="M5 8h14M9 4v4M7 8c0 4 3 7 7 8M15 8c-1 4-4 7-9 9"/><path d="M14 21l4-9 4 9M15.5 18h5"/>',
+  plane:
+    '<path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>',
+  music: '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+  book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
+  film: '<rect x="2" y="2" width="20" height="20" rx="2.2"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/>',
+  camera: '<path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>',
+  sport: '<polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>',
+  food: '<path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/>',
+  users: '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
   car: '<path d="M5 17h14v-5l-2-5H7l-2 5v5z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/>',
 };
 const icon = (name, cls = 'ic') =>
@@ -92,8 +101,26 @@ function langScore(l) {
   return 60;
 }
 
+// Une compétence peut être un texte ou { "nom": "...", "score": 0-100 }.
+const label = (x) => (typeof x === 'string' ? x : x?.nom ?? '');
+const score = (x) => (typeof x === 'object' && typeof x?.score === 'number' ? x.score : null);
 const list = (arr, cls = '') =>
-  arr && arr.length ? `<ul class="${cls}">${arr.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+  arr && arr.length ? `<ul class="${cls}">${arr.map((x) => `<li>${esc(label(x))}</li>`).join('')}</ul>` : '';
+
+// Icône devinée d'après un centre d'intérêt (« Voyages » -> avion…).
+function hobbyIcon(t) {
+  const s = t.toLowerCase();
+  if (/voyag/.test(s)) return 'plane';
+  if (/musi|chant/.test(s)) return 'music';
+  if (/lect|livre|écri|ecri/.test(s)) return 'book';
+  if (/ciné|cine|film|série|serie/.test(s)) return 'film';
+  if (/photo/.test(s)) return 'camera';
+  if (/sport|foot|basket|course|natation|danse|fitness|marche/.test(s)) return 'sport';
+  if (/cuisin|pâtiss|patiss/.test(s)) return 'food';
+  if (/bénévol|benevol|associ|humain|social/.test(s)) return 'users';
+  if (/informat|tech|jeu/.test(s)) return 'monitor';
+  return 'heart';
+}
 
 // Bloc de tâches d'une expérience, avec le résultat mis en valeur.
 const tasks = (e) =>
@@ -121,4 +148,4 @@ ${css}
 </style></head><body>${body}</body></html>`;
 }
 
-module.exports = { esc, icon, photoSrc, photoHtml, groupExperiences, contactItems, langScore, list, tasks, shell };
+module.exports = { label, score, hobbyIcon, esc, icon, photoSrc, photoHtml, groupExperiences, contactItems, langScore, list, tasks, shell };

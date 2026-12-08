@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Génère un CV (HTML + PDF A4 + aperçu PNG) à partir d'un fichier JSON.
 //
-//   node cv-studio/generate.js chemin/donnees.json [--modele elegant|corporate|dynamique|tous] [--sortie dossier]
+//   node cv-studio/generate.js chemin/donnees.json [--modele elegant|corporate|dynamique|vague|prestige|ocean|tous] [--sortie dossier]
 //
 // Le texte est réduit automatiquement pour tenir sur 1 page ; s'il y a
 // vraiment trop de contenu, le CV passe proprement sur 2 pages.
@@ -9,7 +9,7 @@ const fs = require('fs');
 const path = require('path');
 const { photoSrc } = require('./lib/common');
 
-const MODELES = ['elegant', 'corporate', 'dynamique'];
+const MODELES = ['elegant', 'corporate', 'dynamique', 'vague', 'prestige', 'ocean'];
 const BASE_FS = 10; // taille du texte de départ (pt)
 const MIN_FS = 8.4; // en dessous, on préfère 2 pages
 
@@ -22,7 +22,7 @@ function args() {
     else o.file = a[i];
   }
   if (!o.file) {
-    console.error('Usage : node cv-studio/generate.js donnees.json [--modele elegant|corporate|dynamique|tous] [--sortie dossier]');
+    console.error('Usage : node cv-studio/generate.js donnees.json [--modele elegant|corporate|dynamique|vague|prestige|ocean|tous] [--sortie dossier]');
     process.exit(1);
   }
   return o;

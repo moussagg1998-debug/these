@@ -2,14 +2,14 @@
 
 Ce guide décrit **comment fabriquer un CV professionnel** pour un client :
 le style visuel, les règles de rédaction, le format des données et les
-commandes. Il s'inspire de 7 modèles de CV modernes (Canva / Pinterest)
-choisis comme référence.
+commandes. Il s'inspire de 10 modèles de CV modernes (Canva / Pinterest)
+choisis comme référence, déclinés en **6 modèles** prêts à l'emploi.
 
 ---
 
 ## 1. Ce qui rend ces CV « pros » (règles tirées des modèles)
 
-Points communs aux 7 modèles de référence :
+Points communs aux 10 modèles de référence :
 
 | Règle | Détail |
 |---|---|
@@ -28,7 +28,7 @@ Points communs aux 7 modèles de référence :
 
 ---
 
-## 2. Les 3 modèles disponibles
+## 2. Les 6 modèles disponibles
 
 ### `elegant` : sombre et doré
 *Inspiré de « Jemima Kifukidi » et « Sania Sajid ».*
@@ -53,6 +53,42 @@ Points communs aux 7 modèles de référence :
 - Dates dans des étiquettes, langues en points (●●●●○).
 - **Pour :** jeunes diplômés, informatique, communication, profils créatifs.
 
+### `vague` : vagues bleu nuit et cyan
+*Inspiré de « Adrian Rafael ».*
+- Page blanche encadrée de vagues en haut et en bas, photo ronde à bord blanc qui chevauche la vague.
+- Prénom en cyan et nom en blanc sur le fond bleu nuit.
+- Colonne gauche blanche avec des titres centrés, des icônes dans des ronds cyan et des **barres de niveau** (langues, compétences notées).
+- Titres de section dans des bandeaux bleu nuit avec une pointe cyan, et les dates dans une colonne à gauche.
+- Loisirs en **icônes** devinées automatiquement (voyage, musique, lecture, sport, cuisine…).
+- **Pour :** informatique, technique, ingénierie, et tous les profils « modernes et propres ».
+
+### `prestige` : bleu roi et grand cartouche
+*Inspiré de « Charlotte Newman ».*
+- Grand cartouche arrondi bordé de blanc, nom en lettres à empattements (style magazine), titre dans une pilule blanche.
+- Très grande photo ronde à droite, colonne gauche en dégradé bleu roi.
+- Frise verticale avec un petit cercle à chaque section.
+- **Pour :** communication, marketing, commerce, postes où l'image compte.
+
+### `ocean` : ardoise et rubans bleu-vert
+*Inspiré de « Jhony Killer ».*
+- Colonne ardoise avec une bande bleu-vert sur le bord, photo ronde et bulles décoratives.
+- Titres de la colonne en **rubans** qui débordent sur la gauche, avec un pli.
+- En-tête en dégradé arrondi, titres de section en pilules avec une icône.
+- Niveaux de langue en petits blocs (▬▬▬▬▭), loisirs en icônes blanches.
+- **Pour :** design, créatifs, technique, logistique.
+
+### Choisir rapidement
+
+| Métier du client | Modèle conseillé |
+|---|---|
+| Accueil, santé, administration, hôtellerie | `elegant` |
+| Banque, finance, comptabilité | `corporate` |
+| Jeune diplômé, communication | `dynamique` ou `prestige` |
+| Informatique, technique, ingénierie | `vague` |
+| Créatif, design, logistique | `ocean` |
+
+En cas de doute, générer les 6 (`--modele tous`) et laisser le client choisir sur les aperçus.
+
 ### Changer les couleurs
 Dans le JSON du client, ajouter par exemple :
 ```json
@@ -65,6 +101,8 @@ Palettes qui marchent bien :
 - **Bleu marine :** fond `#26364f`
 - **Turquoise :** accent `#1597a8`, accent2 `#0b6f86`
 - **Orange chaud :** accent `#e07a2f`, accent2 `#b85a1c`
+- **Vague verte :** fond `#1e3d34`, accent `#2fbf71` (modèle `vague`)
+- **Prestige bordeaux :** fond `#6b1d34`, fond2 `#3d0f1d` (modèle `prestige`)
 
 ---
 
@@ -105,7 +143,7 @@ Un fichier par client. Exemple complet : [`exemples/exemple.json`](exemples/exem
 
 ```jsonc
 {
-  "modele": "elegant",              // elegant | corporate | dynamique
+  "modele": "elegant",              // elegant | corporate | dynamique | vague | prestige | ocean
   "prenom": "Mariama",
   "nom": "SARR",                     // en majuscules
   "titre": "Assistante administrative",
@@ -119,7 +157,7 @@ Un fichier par client. Exemple complet : [`exemples/exemple.json`](exemples/exem
     "site": "…",                     // facultatif
     "permis": "Permis B"             // facultatif
   },
-  "competences": ["…"],
+  "competences": ["…", { "nom": "Excel", "score": 80 }],  // texte, ou nom + score (barres dans vague/ocean)
   "qualites": ["…"],
   "logiciels": ["Word", "Excel"],
   "langues": [{ "nom": "Français", "niveau": "Courant", "score": 85 }],  // score facultatif (0-100)
@@ -147,7 +185,7 @@ Les sections vides n'apparaissent pas : on peut omettre tout champ facultatif.
 # 1 modèle (celui indiqué dans le JSON)
 node cv-studio/generate.js cv-studio/clients/prenom-nom/prenom-nom.json
 
-# Les 3 modèles d'un coup, pour laisser le client choisir
+# Les 6 modèles d'un coup, pour laisser le client choisir
 node cv-studio/generate.js cv-studio/clients/prenom-nom/prenom-nom.json --modele tous
 ```
 
@@ -173,7 +211,7 @@ Claude Code). Les polices viennent de Google Fonts (connexion Internet nécessai
    Les vocaux sont acceptés.
 2. **Encaisser l'acompte** (50 %, Wave ou Orange Money).
 3. **Créer** `cv-studio/clients/prenom-nom/prenom-nom.json` (+ la photo dans le même dossier).
-4. **Générer les 3 modèles** (`--modele tous`) et envoyer les aperçus PNG pour que le client choisisse.
+4. **Générer les 6 modèles** (`--modele tous`) et envoyer les aperçus PNG pour que le client choisisse.
 5. **Lister au client les points à vérifier** : dates qui se chevauchent, infos manquantes, formulations adoucies.
 6. **Corriger le JSON** et régénérer le modèle choisi.
 7. **Livrer le PDF** après le solde.
