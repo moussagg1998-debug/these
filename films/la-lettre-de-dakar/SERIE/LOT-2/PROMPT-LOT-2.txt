@@ -1,5 +1,5 @@
 I am sending you 6 images and 6 video prompts. Please generate 6 SEPARATE videos, one video per image, in this order. Each video starts from its own image as its first frame and follows only its own prompt. The images are:
-- image 1, E2-01: vertical close-up of the older woman holding up a white envelope stamped « CONFIDENTIEL ».
+- image 1, E2-01: vertical close-up of the older woman holding up a white envelope stamped the words CONFIDENTIEL.
 - image 2, E2-02: vertical close-up of the young woman in the pink hijab, lying with a smile.
 - image 3, E2-03: insert: a young hand snatches the white envelope from an older hand with a gold bracelet, above the counter.
 - image 4, E2-04: the two women face each other across the counter; the young one hides the envelope in the pocket of her abaya.
@@ -16,7 +16,7 @@ THE FACES COME FROM THE IMAGE: every person keeps exactly the face, the age, the
 
 CAST, CLOSED: exactly 1 named person, the ones already in the image: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA). The background stays empty of people. Each person has exactly two hands and two arms.
 
-OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the shelves of folded colourful fabrics, softly blurred behind her; a white envelope stamped « CONFIDENTIEL » in red, held up in Awa's RIGHT hand next to her face. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
+OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the shelves of folded colourful fabrics, softly blurred behind her; a white envelope stamped the words CONFIDENTIEL in red, held up in Awa's RIGHT hand next to her face. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
 
 FRAME EDGES, LOCKED for the whole 10 seconds: the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background. Nothing enters the frame from any edge: no foot, no hand, no head, no object, no person.
 
@@ -108,7 +108,7 @@ THE FACES COME FROM THE IMAGE: every person keeps exactly the face, the age, the
 
 CAST, CLOSED: exactly 2 named people, the ones already in the image: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA), THE YOUNG WOMAN IN THE PINK HIJAB (MARIAMA). The background stays empty of people. Each person has exactly two hands and two arms.
 
-OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the wooden counter at the bottom of the frame; a white envelope stamped « CONFIDENTIEL » in red, held in Awa's hand at the first frame. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
+OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the wooden counter at the bottom of the frame; a white envelope stamped the words CONFIDENTIEL in red, held in Awa's hand at the first frame. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
 
 THE SET IS LOCKED FOR THE WHOLE 10 SECONDS: the background is exactly the background of the attached image from the first frame to the last frame: the same walls, the same colours, the same doors and windows, the same light and the same shadows, in the same places. The camera keeps this exact framing: one fixed shot, no cut to a closer shot, no zoom in, no zoom out, no pan, no reframing on a face. The frame at 9.9 seconds shows the same place, from the same angle, as the frame at 0.0 seconds.
 

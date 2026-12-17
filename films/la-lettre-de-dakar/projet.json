@@ -17,9 +17,9 @@
    "age": 60,
    "pronom": "her",
    "etiquette": "THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA)",
-   "visage": "a dignified 60-year-old Senegalese woman: deep dark brown skin, a round full face, fine wrinkles at the corners of the eyes, high cheekbones, dark kind but severe eyes, a wide nose, full lips, a small dark mole on her RIGHT cheek beside the nose; plump, medium height",
+   "visage": "a dignified 60-year-old Senegalese woman: deep dark brown skin, a round full face, fine wrinkles at the corners of the eyes, high cheekbones, dark kind but severe eyes, a wide nose, full lips, three small dark moles: one on her RIGHT cheek, two on her LEFT cheek (one beside the nose, one near the corner of the mouth); plump, medium height",
    "cheveux": "her hair fully covered by a bright yellow headscarf tied in a high knot on top of her head, Senegalese style",
-   "tenue": "a long loose boubou in a deep blue and yellow wax print with wide sleeves, flat gold sandals",
+   "tenue": "a long loose boubou in a deep blue and yellow wax print, with wide elbow-length sleeves and vertical yellow patterned bands, flat brown leather sandals",
    "objet": "large gold hoop earrings and a thin gold bracelet on her LEFT wrist",
    "voix": "a woman's voice of 60, LOW and warm pitch, velvety and slightly husky timbre, SLOW pace with short pauses, calm and dignified authority, a light Senegalese accent, she breathes in slowly before speaking",
    "contraste": "Awa's voice is low, slow and velvety; it never sounds like Mariama's higher, faster, breathy voice."
@@ -29,10 +29,10 @@
    "age": 30,
    "pronom": "her",
    "etiquette": "THE YOUNG WOMAN IN THE PINK HIJAB (MARIAMA)",
-   "visage": "a beautiful 30-year-old Senegalese woman, clearly Awa's daughter: dark brown skin, a slim oval face, the same high cheekbones as her mother, large dark almond eyes with tired shadows under them, a small straight nose, full lips, a small pale scar through her LEFT eyebrow; slim and tall",
+   "visage": "a beautiful 30-year-old Senegalese woman, clearly Awa's daughter: dark brown skin, a slim oval face, the same high cheekbones as her mother, large dark almond eyes with tired shadows under them, a small straight nose, full lips, a small pale scar through her RIGHT eyebrow; slim and tall",
    "cheveux": "a soft dusty-pink hijab in light matte jersey, wrapped neatly around her face: it covers ALL her hair, her ears, her neck and falls over her chest and shoulders; only her face is visible, framed by the fabric in a smooth oval; a modern, elegant hijabi style; no hair and no neck visible, from any angle",
    "tenue": "a long, loose, plain beige abaya with long wide sleeves down to the wrists and two side pockets, reaching her ankles, worn over a long cream dress; white sneakers; modest and elegant",
-   "objet": "a thin silver bracelet on her RIGHT wrist and a small silver brooch pinning the hijab at the side of her LEFT temple",
+   "objet": "a thin silver bracelet on her RIGHT wrist and a small silver brooch pinning the hijab at the side of her RIGHT temple",
    "voix": "a woman's voice of 30, MEDIUM-HIGH pitch, clear and slightly breathy timbre, FAST pace, soft and nervous, a light Senegalese accent mixed with Parisian French, her sentences rise slightly at the end",
    "contraste": "Mariama's voice is higher, faster and breathier; it never sounds like Awa's low, slow, velvety voice."
   }
@@ -40,9 +40,9 @@
  "decors": {
   "RUE": {
    "lumiere": "early morning sunlight, warm and low, long soft shadows",
-   "texte": "A quiet sandy street in a popular district of Dakar: the tall front of a small fabric shop with a white-washed wall, a hand-painted blue sign above the door reading « TISSUS AWA », colourful wax-print fabrics hanging on both sides of the open wooden door, a low concrete step in front of the door, empty of people.",
+   "texte": "A quiet sandy street in a popular district of Dakar: the tall front of a small fabric shop with a white-washed wall, a weathered blue wooden sign above the door with the words TISSUS AWA painted in white, colourful wax-print fabrics hanging on both sides of the open wooden door, a low concrete step in front of the door, empty of people.",
    "objets": [
-    "the hand-painted blue sign « TISSUS AWA » above the door",
+    "the hand-painted blue sign the words TISSUS AWA above the door",
     "the colourful wax-print fabrics hanging on both sides of the door",
     "the open wooden door in the centre",
     "the low concrete step in front of the door"
@@ -50,7 +50,7 @@
   },
   "BOUTIQUE": {
    "lumiere": "morning sunlight through the open door on the right, warm and soft",
-   "texte": "Inside a small fabric shop in Dakar: a long wooden counter in the centre, the back wall covered with wooden shelves stacked with folded colourful wax-print fabrics, an old standing fan on the floor at the left, the open wooden door on the right with the sunny sandy street outside, empty of people.",
+   "texte": "Inside a small fabric shop in Dakar: a big dark wooden counter in the centre-left, in front of the shelves, the back wall covered with wooden shelves stacked with folded colourful wax-print fabrics, an old standing fan on the floor at the left, the open wooden door on the right with the sunny sandy street outside, empty of people.",
    "objets": [
     "the long wooden counter in the centre",
     "the wooden shelves of folded colourful wax-print fabrics on the back wall",
@@ -60,12 +60,12 @@
   },
   "COUR": {
    "lumiere": "golden orange sunset light, long warm shadows",
-   "texte": "The inner courtyard of a family house in Dakar at sunset: sand-coloured walls, a big mango tree on the left, a low wooden bench in the centre, a low wooden stool in front of the bench with a small metal tray, a blue enamel teapot and two small tea glasses on it, a green metal door in the back wall on the right, empty of people.",
+   "texte": "The inner courtyard of a family house in Dakar at sunset: sand-coloured walls, a big mango tree on the left, a low wooden bench in the centre, a low wooden stool in front of the bench with a small metal tray, a chipped blue enamel teapot and three small tea glasses on it, a green metal door with iron patterns in the back wall on the right, a corrugated metal roof edge at the top right, electric wires across the sky, an old tyre on the ground at the far left, empty of people.",
    "objets": [
     "the big mango tree on the left",
     "the low wooden bench in the centre",
     "the low wooden stool in front of the bench",
-    "the small metal tray with the blue enamel teapot and two small tea glasses on the stool",
+    "the small metal tray with the blue enamel teapot and three small tea glasses on the stool",
     "the green metal door in the back wall on the right"
    ]
   }
@@ -137,11 +137,11 @@
    },
    "tenus": [
     "a small black suitcase on wheels, its handle in Mariama's LEFT hand",
-    "a white envelope stamped « CONFIDENTIEL » in red in Mariama's RIGHT hand"
+    "a white envelope stamped the words CONFIDENTIEL in red in Mariama's RIGHT hand"
    ],
    "cadre": "9:16 vertical wide shot at eye level of the shop front, the blue sign at the top, the open door in the centre, Mariama in front",
    "bords": "the top edge is the blue sign; the bottom edge is the sandy street with her feet fully visible; the left and right edges are the white-washed wall with hanging fabrics.",
-   "texte_ecrit": "« TISSUS AWA » on the blue sign",
+   "texte_ecrit": "the words TISSUS AWA on the blue sign",
    "regard": "Mariama looks at the door, her mouth CLOSED; she does not look at the camera.",
    "emotions": {
     "MARIAMA": "nervous: DRY eyes."
@@ -164,7 +164,7 @@
     "MARIAMA": "stands in front of the counter on the RIGHT half, seen from the chest up, her face three-quarter towards the camera and towards Awa."
    },
    "tenus": [
-    "a white envelope stamped « CONFIDENTIEL » in red in Mariama's RIGHT hand, held low"
+    "a white envelope stamped the words CONFIDENTIEL in red in Mariama's RIGHT hand, held low"
    ],
    "cadre": "9:16 vertical medium two-shot at eye level, the two women close together seen from the chest up, Awa on the left half behind the counter, Mariama on the right half",
    "bords": "the top edge is the shelves of fabrics above their heads; the bottom edge cuts both women at the chest, on the counter; the left and right edges cut their outer shoulders.",
@@ -232,26 +232,26 @@
    "id": "E1-06",
    "lieu": "BOUTIQUE",
    "base": "E1-04",
-   "description": "CLIFFHANGER insert: a white envelope stamped « CONFIDENTIEL » lies on the shop floor.",
+   "description": "CLIFFHANGER insert: a white envelope stamped the words CONFIDENTIEL lies on the shop floor.",
    "decor_objets": [
     "the concrete floor of the shop, filling the frame",
     "the foot of the wooden counter at the top"
    ],
    "tenus": [
-    "a white envelope stamped « CONFIDENTIEL » in red, lying on the floor"
+    "a white envelope stamped the words CONFIDENTIEL in red, lying on the floor"
    ],
    "cadre": "9:16 vertical close-up insert looking down at the floor, the envelope in the centre",
    "bords": "only the concrete floor, with the foot of the counter at the top.",
-   "texte_ecrit": "« CONFIDENTIEL » stamped in red on the envelope",
+   "texte_ecrit": "the words CONFIDENTIEL stamped in red on the envelope",
    "gestes": "nothing moves except the light: the envelope stays still on the floor for the whole 10 seconds.",
-   "fin": "the envelope « CONFIDENTIEL » on the floor, still.",
+   "fin": "the envelope the words CONFIDENTIEL on the floor, still.",
    "son": "the shop goes silent: only the hum of the fan and a sharp intake of breath at 2 seconds"
   },
   {
    "id": "E2-01",
    "lieu": "BOUTIQUE",
    "base": "E1-05",
-   "description": "vertical close-up of the older woman holding up a white envelope stamped « CONFIDENTIEL ».",
+   "description": "vertical close-up of the older woman holding up a white envelope stamped the words CONFIDENTIEL.",
    "persos": [
     "AWA"
    ],
@@ -259,14 +259,14 @@
     "AWA": "vertical close-up, head and shoulders filling the frame, in the fabric shop, her face three-quarter towards the camera and turned to the RIGHT towards Mariama, who is out of the frame."
    },
    "tenus": [
-    "a white envelope stamped « CONFIDENTIEL » in red, held up in Awa's RIGHT hand next to her face"
+    "a white envelope stamped the words CONFIDENTIEL in red, held up in Awa's RIGHT hand next to her face"
    ],
    "decor_objets": [
     "the shelves of folded colourful fabrics, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Awa, head and shoulders, the shelves of colourful fabrics softly blurred behind her",
    "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
-   "texte_ecrit": "« CONFIDENTIEL » stamped in red on the envelope",
+   "texte_ecrit": "the words CONFIDENTIEL stamped in red on the envelope",
    "repliques": [
     [
      0,
@@ -332,7 +332,7 @@
     "the wooden counter at the bottom of the frame"
    ],
    "tenus": [
-    "a white envelope stamped « CONFIDENTIEL » in red, held in Awa's hand at the first frame"
+    "a white envelope stamped the words CONFIDENTIEL in red, held in Awa's hand at the first frame"
    ],
    "cadre": "9:16 vertical close-up insert of the hands above the counter",
    "regard": "Only the two hands are visible: no face, no body.",
@@ -463,10 +463,10 @@
     "the big mango tree on the left",
     "the low wooden bench in the centre",
     "the low wooden stool in front of the bench",
-    "the small metal tray with the blue enamel teapot and two small tea glasses on the stool"
+    "the small metal tray with the blue enamel teapot and three small tea glasses on the stool"
    ],
    "tenus": [
-    "a white envelope stamped « CONFIDENTIEL » in red, held out in Mariama's RIGHT hand towards Awa",
+    "a white envelope stamped the words CONFIDENTIEL in red, held out in Mariama's RIGHT hand towards Awa",
     "a bundle wrapped in an old indigo-blue cloth with white hand-embroidered patterns, tied with a knot, on Awa's lap"
    ],
    "cadre": "9:16 vertical medium two-shot at eye level, the two women side by side on the bench seen from the waist up, Awa on the left half, Mariama on the right half, the mango leaves above them",
@@ -495,7 +495,7 @@
    "id": "E3-02",
    "lieu": "COUR",
    "base": "E3-01",
-   "description": "insert: older hands with a gold bracelet hold an unfolded letter titled « LETTRE DE LICENCIEMENT ».",
+   "description": "insert: older hands with a gold bracelet hold an unfolded letter titled the words LETTRE DE LICENCIEMENT.",
    "persos": [
     "AWA"
    ],
@@ -510,7 +510,7 @@
    ],
    "cadre": "9:16 vertical close-up insert over Awa's shoulder on the letter, golden sunset light",
    "regard": "Only Awa's hands and the letter are visible: no face.",
-   "texte_ecrit": "« LETTRE DE LICENCIEMENT » printed as the title at the top of the letter",
+   "texte_ecrit": "the words LETTRE DE LICENCIEMENT printed as the title at the top of the letter",
    "gestes": "the hands hold the letter still; at 6 seconds the fingers tighten on the paper.",
    "fin": "the letter held still, the title readable.",
    "son": "the courtyard ambience, very low, the rustle of paper"
@@ -596,7 +596,7 @@
     "the big mango tree on the left",
     "the low wooden bench in the centre",
     "the low wooden stool in front of the bench",
-    "the small metal tray with the blue enamel teapot and two small tea glasses on the stool"
+    "the small metal tray with the blue enamel teapot and three small tea glasses on the stool"
    ],
    "tenus": [
     "a bundle wrapped in an old indigo-blue cloth with white hand-embroidered patterns, tied with a knot, on Awa's lap"
@@ -726,7 +726,7 @@
     "the big mango tree on the left",
     "the low wooden bench in the centre",
     "the low wooden stool in front of the bench",
-    "the small metal tray with the blue enamel teapot and two small tea glasses on the stool"
+    "the small metal tray with the blue enamel teapot and three small tea glasses on the stool"
    ],
    "tenus": [
     "a bundle wrapped in an old indigo-blue cloth with white hand-embroidered patterns, tied with a knot, on Awa's lap"
@@ -976,7 +976,7 @@
     "the big mango tree on the left",
     "the low wooden bench in the centre",
     "the low wooden stool in front of the bench",
-    "the small metal tray with the blue enamel teapot and two small tea glasses on the stool"
+    "the small metal tray with the blue enamel teapot and three small tea glasses on the stool"
    ],
    "tenus": [
     "the old indigo-blue cloth with white embroidery, unfolded in Awa's hands",
