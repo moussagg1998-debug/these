@@ -28,11 +28,11 @@
    "image": "MARIAMA-J1",
    "age": 30,
    "pronom": "her",
-   "etiquette": "THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA)",
+   "etiquette": "THE YOUNG WOMAN IN THE PINK HEADSCARF AND BEIGE TRENCH COAT (MARIAMA)",
    "visage": "a beautiful 30-year-old Senegalese woman, clearly Awa's daughter: dark brown skin, a slim oval face, the same high cheekbones as her mother, large dark almond eyes with tired shadows under them, a small straight nose, full lips, a small pale scar through her LEFT eyebrow; slim and tall",
-   "cheveux": "long black box braids tied in a low ponytail",
+   "cheveux": "her hair and her ears fully covered by a soft dusty-pink headscarf, smoothly wrapped around her head and tied at the back of her neck, modern Parisian style; no hair is visible at all, from any angle",
    "tenue": "a light beige trench coat worn open over a plain white t-shirt, dark blue jeans, white sneakers",
-   "objet": "small silver stud earrings and a thin silver necklace",
+   "objet": "a thin silver necklace",
    "voix": "a woman's voice of 30, MEDIUM-HIGH pitch, clear and slightly breathy timbre, FAST pace, soft and nervous, a light Senegalese accent mixed with Parisian French, her sentences rise slightly at the end",
    "contraste": "Mariama's voice is higher, faster and breathier; it never sounds like Awa's low, slow, velvety voice."
   }
@@ -85,7 +85,7 @@
     "the white-washed shop front with the hanging fabrics, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Mariama, head and shoulders, the white-washed shop front and the blue sign softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -211,7 +211,7 @@
     "the shelves of folded colourful fabrics, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Awa, head and shoulders, the shelves of colourful fabrics softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -265,7 +265,7 @@
     "the shelves of folded colourful fabrics, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Awa, head and shoulders, the shelves of colourful fabrics softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "texte_ecrit": "« CONFIDENTIEL » stamped in red on the envelope",
    "repliques": [
     [
@@ -298,7 +298,7 @@
     "the shelves of folded colourful fabrics, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Mariama, head and shoulders, the shelves of colourful fabrics softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -398,7 +398,7 @@
     "the shelves of folded colourful fabrics, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Awa, head and shoulders, the shelves of colourful fabrics softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -430,7 +430,7 @@
     "the shelves of folded colourful fabrics, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Mariama, head and shoulders, the shelves of colourful fabrics softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -530,7 +530,7 @@
     "the sand-coloured wall and the mango leaves, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Awa, head and shoulders, the sand-coloured wall and the mango leaves softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -562,7 +562,7 @@
     "the sand-coloured wall and the mango leaves, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Mariama, head and shoulders, the sand-coloured wall and the mango leaves softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -646,7 +646,7 @@
     "the sand-coloured wall and the mango leaves, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Awa, head and shoulders, the sand-coloured wall and the mango leaves softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "emotions": {
     "AWA": "fear growing into anger: DRY eyes, her jaw tightens."
    },
@@ -669,7 +669,7 @@
     "the sand-coloured wall and the mango leaves, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Mariama, head and shoulders, the sand-coloured wall and the mango leaves softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -701,7 +701,7 @@
     "the sand-coloured wall and the mango leaves, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Awa, head and shoulders, the sand-coloured wall and the mango leaves softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "emotions": {
     "AWA": "stunned, then deeply sad: DRY eyes."
    },
@@ -776,7 +776,7 @@
     "the sand-coloured wall and the mango leaves, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Awa, head and shoulders, the sand-coloured wall and the mango leaves softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -855,7 +855,7 @@
     "the sand-coloured wall and the mango leaves, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Awa, head and shoulders, the sand-coloured wall and the mango leaves softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -887,7 +887,7 @@
     "the sand-coloured wall and the mango leaves, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Mariama, head and shoulders, the sand-coloured wall and the mango leaves softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "emotions": {
     "MARIAMA": "overwhelmed: ONLY Mariama cries; one tear rolls down her RIGHT cheek from 3 seconds."
    },
@@ -910,7 +910,7 @@
     "the sand-coloured wall and the mango leaves, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Mariama, head and shoulders, the sand-coloured wall and the mango leaves softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -942,7 +942,7 @@
     "the sand-coloured wall and the mango leaves, softly blurred behind her"
    ],
    "cadre": "9:16 vertical close-up of Awa, head and shoulders, the sand-coloured wall and the mango leaves softly blurred behind her",
-   "bords": "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
    "repliques": [
     [
      0,
@@ -1003,7 +1003,7 @@
    ],
    "places": {
     "AWA": "sits on the bench on the LEFT, seen from behind, her yellow headscarf visible, her face NOT visible.",
-    "MARIAMA": "sits on the bench on the RIGHT, seen from behind, the indigo cloth on her shoulders, her face NOT visible."
+    "MARIAMA": "sits on the bench on the RIGHT, seen from behind, her pink headscarf visible, the indigo cloth on her shoulders, her face NOT visible."
    },
    "decor_objets": [
     "the low wooden bench",

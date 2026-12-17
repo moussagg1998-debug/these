@@ -27,7 +27,7 @@ def cuc(k, lieu):
     bg = {"B": "the shelves of colourful fabrics", "C": "the sand-coloured wall and the mango leaves", "R": "the white-washed shop front and the blue sign"}[lieu]
     return f"9:16 vertical close-up of {k.capitalize()}, head and shoulders, {bg} softly blurred behind her"
 BLUR = {"B": ["the shelves of folded colourful fabrics, softly blurred behind her"], "C": ["the sand-coloured wall and the mango leaves, softly blurred behind her"], "R": ["the white-washed shop front with the hanging fabrics, softly blurred behind her"]}
-CUB = "the top edge is just above her headscarf or hair; the bottom edge cuts at her shoulders; the left and right edges are the blurred background."
+CUB = "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background."
 def say(t0, t1, k, ton, txt): return [t0, t1, k, ton, txt]
 
 # ======== ÉPISODE 1 — LE RETOUR
