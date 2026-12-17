@@ -16,13 +16,13 @@ THE FACES COME FROM THE IMAGE: every person keeps exactly the face, the age, the
 
 CAST, CLOSED: exactly 1 named person, the ones already in the image: THE YOUNG WOMAN IN THE PINK HIJAB (MARIAMA). The background stays empty of people. Each person has exactly two hands and two arms.
 
-OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the white-washed shop front with the hanging fabrics, softly blurred behind her. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
+OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the open dark shop door on the left; the colourful wax-print fabrics hanging beside the door; the blue sign with the words TISSUS AWA at the top left, partly cut by the frame; the white-washed wall. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
 
-FRAME EDGES, LOCKED for the whole 10 seconds: the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background. Nothing enters the frame from any edge: no foot, no hand, no head, no object, no person.
+FRAME EDGES, LOCKED for the whole 10 seconds: the top edge cuts the blue sign at the top left and the sky at the top right; the bottom edge cuts at her chest; the left edge is her raised hand on the hanging fabrics; the right edge is the blurred white street. Nothing enters the frame from any edge: no foot, no hand, no head, no object, no person.
 
 THE SET IS LOCKED FOR THE WHOLE 10 SECONDS: the background is exactly the background of the attached image from the first frame to the last frame: the same walls, the same colours, the same doors and windows, the same light and the same shadows, in the same places. The camera keeps this exact framing: one fixed shot, no cut to a closer shot, no zoom in, no zoom out, no pan, no reframing on a face. The frame at 9.9 seconds shows the same place, from the same angle, as the frame at 0.0 seconds.
 
-PLACES AND HEADS, LOCKED: THE YOUNG WOMAN IN THE PINK HIJAB (MARIAMA): vertical close-up, head and shoulders filling the frame, in the street in front of the shop, her face three-quarter towards the camera and looking at the shop door on the left, out of the frame. Each person keeps this exact place, this body position and this head orientation for the whole clip; feet stay still; heads stay turned the same way; every gaze stays on the other person or down.
+PLACES AND HEADS, LOCKED: THE YOUNG WOMAN IN THE PINK HIJAB (MARIAMA): vertical medium close-up from the chest up, in the street in front of the shop, her face in three-quarter profile turned to the LEFT, looking at the open shop door on the left; one of her hands is raised at the left edge of the frame, resting on the hanging fabrics, still. Each person keeps this exact place, this body position and this head orientation for the whole clip; feet stay still; heads stay turned the same way; every gaze stays on the other person or down.
 
 THE YOUNG WOMAN IN THE PINK HIJAB (MARIAMA) SPEAKS FROM THE VERY FIRST FRAME, ON SCREEN: at 0.0 seconds MARIAMA's mouth is already open on the first word; voice and lips start at the same instant. It is dialogue acted on screen, the voice coming from the visible moving lips, never a narrator's voice.
 
@@ -39,7 +39,7 @@ ONE SPEAKER ONLY: MARIAMA is the only person who speaks in this clip, once; no o
 
 EMOTIONS, LOCKED PER PERSON from the first frame to the last frame: THE YOUNG WOMAN IN THE PINK HIJAB (MARIAMA): scared and tired: DRY eyes. Each person keeps their own emotion; the feelings of one person stay with that person.
 
-WHAT MOVES: only Mariama's mouth moves, as written; at 7 seconds she breathes in deeply and closes her eyes for one second. Heads stay in the same position: only the eyes, the mouths and the hands move. Everything else stays still.
+WHAT MOVES: only Mariama's mouth moves, as written; her raised hand stays still on the fabrics; at 7 seconds she breathes in deeply and closes her eyes for one second. Heads stay in the same position: only the eyes, the mouths and the hands move. Everything else stays still.
 
 NOTHING NEW APPEARS: from the first frame to the last frame, no new person, no passer-by, no extra hand, no new object, no animal and no vehicle enters the frame; nothing appears out of nowhere and nothing disappears. There is no cut, no change of scene, no jump to another place or another person, no zoom: the whole clip is the attached first image coming to life, and only the movements written in WHAT MOVES happen.
 
@@ -47,7 +47,7 @@ AFTER THE LAST SENTENCE (from 6.5 s to 10 s): every mouth stays closed and still
 
 THE LAST IMAGE at 10 seconds: Mariama in close-up, mouth closed, eyes open, looking at the door. The last seconds are the same shot as the first second, with the same framing and the same set, until the very end.
 
-CAMERA: 9:16 vertical close-up of Mariama, head and shoulders, the white-washed shop front and the blue sign softly blurred behind her. The camera stays perfectly still for the whole 10 seconds, like a photograph on a tripod: the same distance, the same angle and the same framing from the first frame to the last frame, in one single take. Real-time speed, natural human movements.
+CAMERA: 9:16 vertical medium close-up of Mariama from the chest up, the shop door, the hanging fabrics and the blue sign at the top left, softly blurred. The camera stays perfectly still for the whole 10 seconds, like a photograph on a tripod: the same distance, the same angle and the same framing from the first frame to the last frame, in one single take. Real-time speed, natural human movements.
 
 SOUND: an early morning street in Dakar: a rooster, a light wind; the voices are clear and in front.
 

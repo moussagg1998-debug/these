@@ -29,10 +29,10 @@
    "age": 30,
    "pronom": "her",
    "etiquette": "THE YOUNG WOMAN IN THE PINK HIJAB (MARIAMA)",
-   "visage": "a beautiful 30-year-old Senegalese woman, clearly Awa's daughter: dark brown skin, a slim oval face, the same high cheekbones as her mother, large dark almond eyes with tired shadows under them, a small straight nose, full lips, a small pale scar through her RIGHT eyebrow; slim and tall",
+   "visage": "a beautiful 30-year-old Senegalese woman, clearly Awa's daughter: dark brown skin, a slim oval face, the same high cheekbones as her mother, large dark almond eyes with tired shadows under them, a small straight nose, full lips, a small pale scar through her LEFT eyebrow; slim and tall",
    "cheveux": "a soft dusty-pink hijab in light matte jersey, wrapped neatly around her face: it covers ALL her hair, her ears, her neck and falls over her chest and shoulders; only her face is visible, framed by the fabric in a smooth oval; a modern, elegant hijabi style; no hair and no neck visible, from any angle",
    "tenue": "a long, loose, plain beige abaya with long wide sleeves down to the wrists and two side pockets, reaching her ankles, worn over a long cream dress; white sneakers; modest and elegant",
-   "objet": "a thin silver bracelet on her RIGHT wrist and a small silver brooch pinning the hijab at the side of her RIGHT temple",
+   "objet": "a thin silver bracelet on her wrist and a small silver safety-pin brooch pinning the hijab at the side of her LEFT temple",
    "voix": "a woman's voice of 30, MEDIUM-HIGH pitch, clear and slightly breathy timbre, FAST pace, soft and nervous, a light Senegalese accent mixed with Parisian French, her sentences rise slightly at the end",
    "contraste": "Mariama's voice is higher, faster and breathier; it never sounds like Awa's low, slow, velvety voice."
   }
@@ -79,13 +79,16 @@
     "MARIAMA"
    ],
    "places": {
-    "MARIAMA": "vertical close-up, head and shoulders filling the frame, in the street in front of the shop, her face three-quarter towards the camera and looking at the shop door on the left, out of the frame."
+    "MARIAMA": "vertical medium close-up from the chest up, in the street in front of the shop, her face in three-quarter profile turned to the LEFT, looking at the open shop door on the left; one of her hands is raised at the left edge of the frame, resting on the hanging fabrics, still."
    },
    "decor_objets": [
-    "the white-washed shop front with the hanging fabrics, softly blurred behind her"
+    "the open dark shop door on the left",
+    "the colourful wax-print fabrics hanging beside the door",
+    "the blue sign with the words TISSUS AWA at the top left, partly cut by the frame",
+    "the white-washed wall"
    ],
-   "cadre": "9:16 vertical close-up of Mariama, head and shoulders, the white-washed shop front and the blue sign softly blurred behind her",
-   "bords": "the top edge is just above her headscarf; the bottom edge cuts at her shoulders; the left and right edges are the blurred background.",
+   "cadre": "9:16 vertical medium close-up of Mariama from the chest up, the shop door, the hanging fabrics and the blue sign at the top left, softly blurred",
+   "bords": "the top edge cuts the blue sign at the top left and the sky at the top right; the bottom edge cuts at her chest; the left edge is her raised hand on the hanging fabrics; the right edge is the blurred white street.",
    "repliques": [
     [
      0,
@@ -98,7 +101,7 @@
    "emotions": {
     "MARIAMA": "scared and tired: DRY eyes."
    },
-   "gestes": "only Mariama's mouth moves, as written; at 7 seconds she breathes in deeply and closes her eyes for one second.",
+   "gestes": "only Mariama's mouth moves, as written; her raised hand stays still on the fabrics; at 7 seconds she breathes in deeply and closes her eyes for one second.",
    "fin": "Mariama in close-up, mouth closed, eyes open, looking at the door.",
    "son": "an early morning street in Dakar: a rooster, a light wind"
   },
