@@ -1,0 +1,143 @@
+{
+ "titre": "LA CLÉ DU MAGASIN (exemple)",
+ "langue": "French",
+ "accent": "a light West African accent",
+ "style": "realiste",
+ "personnages": {
+  "AWA": {
+   "image": "AWA-J1",
+   "age": 32,
+   "pronom": "her",
+   "etiquette": "THE WOMAN IN THE YELLOW HEADSCARF (AWA)",
+   "visage": "a beautiful, determined 32-year-old West African woman: deep brown skin, an oval face, high cheekbones, large dark almond eyes, a small round nose, full lips, a small beauty mark under her LEFT eye; slim, medium height",
+   "cheveux": "her hair fully covered by a bright yellow headscarf tied at the back",
+   "tenue": "a long green and yellow wax-print dress with short sleeves, brown leather sandals",
+   "objet": "small gold stud earrings",
+   "voix": "a woman's voice of 32, MEDIUM pitch, clear and firm timbre, normal pace, calm even when angry, she finishes her sentences low",
+   "contraste": "Awa's voice is calm, clear and medium; it never sounds like Moussa's deep, fast, loud voice."
+  },
+  "MOUSSA": {
+   "image": "MOUSSA-J1",
+   "age": 38,
+   "pronom": "his",
+   "etiquette": "THE MAN IN THE WHITE SHIRT WITH THE SILVER WATCH (MOUSSA)",
+   "visage": "a tall 38-year-old West African man: dark brown skin, a square face, a short black beard, narrow dark eyes, a broad nose, a scar on his RIGHT eyebrow; broad shoulders",
+   "cheveux": "very short black hair",
+   "tenue": "a white long-sleeved shirt with rolled sleeves, dark grey trousers, black shoes",
+   "objet": "a silver wristwatch on his LEFT wrist",
+   "voix": "a man's voice of 38, DEEP pitch, slightly rough timbre, FAST pace, loud and impatient, he breathes out sharply before speaking",
+   "contraste": "Moussa's voice is deep, fast and loud; it never sounds like Awa's calm, medium voice."
+  }
+ },
+ "decors": {
+  "BOUTIQUE": {
+   "lumiere": "late afternoon sunlight through the open front door, warm and soft",
+   "texte": "A small family grocery shop: a wooden counter in the centre, shelves of tins and rice bags on the back wall, a red plastic crate on the floor at the left, an open metal door on the right with the sunny street outside, empty of people.",
+   "objets": [
+    "the wooden counter in the centre",
+    "the shelves of tins and rice bags on the back wall",
+    "the red plastic crate on the floor at the left",
+    "the open metal door on the right"
+   ]
+  }
+ },
+ "plans": [
+  {
+   "id": "A1-01",
+   "lieu": "BOUTIQUE",
+   "description": "in a small grocery shop, a woman in a yellow headscarf behind the counter faces a man in a white shirt.",
+   "persos": [
+    "AWA",
+    "MOUSSA"
+   ],
+   "places": {
+    "AWA": "stands behind the counter on the LEFT, seen from the waist up, her face three-quarter towards the camera and towards Moussa.",
+    "MOUSSA": "stands in front of the counter on the RIGHT, seen from the waist up, his face three-quarter towards the camera and towards Awa."
+   },
+   "cadre": "16:9 medium two-shot at eye level, Awa on the left behind the counter, Moussa on the right",
+   "bords": "the bottom edge cuts both at the waist, on the counter; the left edge is the shelves; the right edge is the open door frame.",
+   "repliques": [
+    [
+     0,
+     4.5,
+     "MOUSSA",
+     "loud and impatient",
+     "Donne-moi la clé du magasin, c'est la boutique de mon père aussi !"
+    ],
+    [
+     5.5,
+     9.5,
+     "AWA",
+     "calm and firm",
+     "Ton père me l'a confiée avant de mourir, et je la garde."
+    ]
+   ],
+   "ecoute": {
+    "AWA": "from 0 to 5 seconds she listens with her lips pressed together, her hands flat on the counter.",
+    "MOUSSA": "from 5.5 to 10 seconds he listens with his lips pressed together, his jaw tight."
+   },
+   "emotions": {
+    "AWA": "calm and determined: DRY eyes.",
+    "MOUSSA": "angry and impatient: DRY eyes."
+   },
+   "gestes": "only one mouth at a time, as written; Awa keeps both hands flat on the counter; Moussa points one finger at the counter at 1 second, then lowers his hand.",
+   "fin": "Awa on the left behind the counter, mouth closed, calm; Moussa on the right, mouth closed, angry.",
+   "son": "a small shop in the afternoon: street noise through the open door, a radio far away"
+  },
+  {
+   "id": "A1-02",
+   "lieu": "BOUTIQUE",
+   "base": "A1-01",
+   "description": "close-up of the woman in the yellow headscarf behind the counter, hurt but firm.",
+   "persos": [
+    "AWA"
+   ],
+   "places": {
+    "AWA": "close-up, head and shoulders, behind the counter, her face three-quarter towards the camera and turned to the RIGHT towards Moussa, who is out of the frame."
+   },
+   "cadre": "16:9 close-up of Awa, head and shoulders, the shelves softly blurred behind her",
+   "bords": "the bottom edge cuts at her shoulders; the left and right edges are the blurred shelves.",
+   "decor_objets": [
+    "the shelves of tins and rice bags, softly blurred behind her"
+   ],
+   "repliques": [
+    [
+     0,
+     7.5,
+     "AWA",
+     "low, slow, every word pressed",
+     "Pendant dix ans, c'est moi qui ai ouvert ce magasin chaque matin, pendant que toi tu dormais."
+    ]
+   ],
+   "emotions": {
+    "AWA": "hurt but firm: her eyes shine with tears that do not fall."
+   },
+   "gestes": "only Awa's mouth moves, as written; at 8 seconds she lowers her eyes.",
+   "fin": "Awa in close-up, mouth closed, eyes lowered.",
+   "son": "the same shop ambience, very low"
+  },
+  {
+   "id": "A1-03",
+   "lieu": "BOUTIQUE",
+   "base": "A1-01",
+   "description": "close-up insert: a woman's hand next to a big old iron key on a wooden counter.",
+   "persos": [
+    "AWA"
+   ],
+   "places": {
+    "AWA": "only her RIGHT hand and wrist are visible, resting flat on the counter next to the key; her body and face are out of the frame."
+   },
+   "cadre": "16:9 close-up insert of the wooden counter, seen from above at an angle, only the hand and the key",
+   "decor_objets": [
+    "the wooden counter, filling the frame"
+   ],
+   "tenus": [
+    "a big old black iron key lying on the counter"
+   ],
+   "gestes": "from 2 to 4 seconds Awa's hand slides slowly onto the key and closes over it; from 4 to 10 seconds the hand stays closed over the key, still.",
+   "fin": "the hand closed over the key on the counter, still.",
+   "son": "the shop ambience, a short metallic sound when the hand closes over the key",
+   "regard": "Only Awa's right hand is visible: no face, no body."
+  }
+ ]
+}

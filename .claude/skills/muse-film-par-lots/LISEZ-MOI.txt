@@ -1,0 +1,31 @@
+SKILL « MUSE FILM PAR LOTS » — tourner un film avec Muse (Meta AI), par lots de 6
+
+  SKILL.md        la méthode complète en 8 étapes. C'est le fichier que Claude doit lire.
+  references/     le détail : les blocs du prompt, les voix, le découpage, le contrôle, les pièges.
+  scripts/        muse_lots.py écrit tous les prompts à partir d'un fichier projet ;
+                  controle_lot.py prépare le contrôle des vidéos reçues.
+  exemple/        un petit projet complet (2 personnages, 1 décor, 3 plans) à copier.
+
+POUR L'INSTALLER SUR CLAUDE (site claude.ai ou application Claude)
+  1. Ne décompressez pas le fichier : gardez le .zip tel quel.
+  2. Dans Claude : Paramètres → Fonctionnalités → Skills → « Importer un skill ».
+     (Activez « Exécution de code » si Claude le demande.)
+  3. Choisissez le fichier muse-film-par-lots.zip.
+  4. Nouvelle conversation, et dites : « On fait un film avec Muse ».
+
+POUR L'INSTALLER (Claude Code)
+  Copier ce dossier dans ~/.claude/skills/ sous le nom muse-film-par-lots.
+  Ensuite, il suffit de dire à Claude : « on fait un film avec Muse » ou
+  « utilise le skill muse-film-par-lots ».
+
+  Sans l'installer : mettre le dossier dans le projet et dire à Claude
+  « lis SKILL-MUSE-FILM-PAR-LOTS/SKILL.md et suis la méthode ».
+
+CE QU'IL FAUT SUR L'ORDINATEUR
+  · Python 3 (pour les scripts) ; ffmpeg (pour le contrôle et le montage).
+  · Optionnel : pip install faster-whisper (transcription des paroles au contrôle).
+  · Un compte ChatGPT (images) et Muse dans l'app Meta AI (vidéos).
+
+ESSAYER LE SCRIPT TOUT DE SUITE
+  python3 scripts/muse_lots.py exemple/projet-exemple.json ESSAI
+  → regarde ESSAI/LOT-1/PROMPT-LOT-1.txt : c'est ce qu'on colle dans Muse.
