@@ -273,7 +273,9 @@ class Projet:
         if persos:
             o.append(f"Only {'this person' if len(persos) == 1 else 'these ' + str(len(persos)) + ' people'}, "
                      + ", ".join(self.et(k) for k in persos)
-                     + ": faces, headwear, clothes and accessories stay exactly as in the image for the whole clip; heads stay in place. "
+                     + ": faces, headwear, clothes and accessories stay exactly as in the image for the whole clip"
+                     + ("; each face stays the same face while the body moves. " if s.get("libre") else "; heads stay in place. ")
+                     + "
                      "The set and every object stay exactly the same; nobody else appears.")
         else:
             o.append("Nobody in the frame for the whole clip; the place and every object stay exactly the same.")

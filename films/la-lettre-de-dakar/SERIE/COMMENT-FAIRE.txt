@@ -1,9 +1,0 @@
-« LA LETTRE DE DAKAR » — COMMENT FAIRE (30 plans, 5 lots)
-
-1. ChatGPT : 1-REFERENCES-A-FAIRE.txt → feuilles et décors dans REFERENCES/. Découper les -VISAGE.
-2. Claude contrôle les feuilles (visages, âges, signes distinctifs, tenues).
-3. ChatGPT : 2-IMAGES-A-FAIRE.txt → une image de départ par plan, rangée dans LOT-n/ sous son nom.
-4. Claude contrôle les images de départ une par une, et corrige les prompts Muse si l'image diffère du texte.
-5. MUSE : une NOUVELLE conversation par lot : joindre les images du lot DANS L'ORDRE (1-…, 2-…),
-   puis coller TOUT le texte de LOT-n/PROMPT-LOT-n.txt en UN seul message.
-6. Ranger les vidéos reçues dans LOT-n/ ; Claude contrôle chaque clip AVANT le montage.
