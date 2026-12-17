@@ -37,6 +37,8 @@ Toi (Claude) tu écris tout, tu contrôles tout. L'utilisateur fait seulement le
 Avec l'utilisateur : l'histoire, les personnages, les décors, le découpage en actes.
 Pour chaque personnage, remplis tous les champs (voir `exemple/projet-exemple.json`) :
 - `format` (dans le projet) : `"16:9"` (défaut) ou `"9:16"` pour TikTok / Reels / Shorts.
+- `moteur` (dans le projet) : `"muse"` (défaut, lots de 6 en un message) ou `"omni"` (Gemini Omni Flash dans
+  Google Flow : un prompt court par vidéo, générée une par une, image de départ en premier cadre).
 - `etiquette` : ce qu'on VOIT, en anglais, en majuscules, avec le prénom entre parenthèses :
   « THE WOMAN IN THE YELLOW HEADSCARF (AWA) ». Muse suit mieux une étiquette visuelle qu'un prénom.
 - `visage` trait par trait, avec **un signe distinctif placé à gauche ou à droite** (grain de

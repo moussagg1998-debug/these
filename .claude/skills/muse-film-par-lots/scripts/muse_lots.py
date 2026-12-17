@@ -53,6 +53,8 @@ class Projet:
         self.format = j.get("format", "16:9")
         assert self.format in ("16:9", "9:16"), "format = 16:9 ou 9:16"
         self.vertical = self.format == "9:16"
+        self.moteur = j.get("moteur", "muse")
+        assert self.moteur in ("muse", "omni"), "moteur = muse ou omni"
         self.F = "9:16 VERTICAL portrait (phone screen, TikTok)" if self.vertical else "16:9 HORIZONTAL"
         self.F_FR = "9:16 PORTRAIT (vertical, TikTok)" if self.vertical else "16:9 PAYSAGE"
         assert self.style in STYLE_IMAGE, "style = realiste ou 3d"
@@ -258,6 +260,46 @@ class Projet:
         o.append("FINAL CHECK before delivering: " + "; ".join(chk) + ".")
         return "\n\n".join(o) + "\n"
 
+    # ---------------------------------------------------------- PROMPT COURT (Gemini Omni Flash, Google Flow)
+    def clip_omni(self, s):
+        """Prompt court (~150-250 mots) pour Omni Flash : intention, mouvement, ce qui reste stable, répliques entre guillemets."""
+        self.clip(s)  # mêmes vérifications que pour Muse (1 phrase par tour, 2 répliques max…)
+        persos = s.get("persos", [])
+        reps = [tuple(r) for r in s.get("repliques", [])]
+        style = ("Photorealistic cinematic drama, 35 mm film look" if self.style == "realiste"
+                 else "High-end stylised 3D animated feature film, the same 3D style as the image in every frame")
+        o = [f"Animate this image as the first frame. One continuous shot, static locked-off camera, no cuts, no zoom, "
+             f"{'vertical 9:16' if self.vertical else 'horizontal 16:9'}, 10 seconds. {style}, exactly the look and light of the image."]
+        if persos:
+            o.append(f"Only {'this person' if len(persos) == 1 else 'these ' + str(len(persos)) + ' people'}, "
+                     + ", ".join(self.et(k) for k in persos)
+                     + ": faces, headwear, clothes and accessories stay exactly as in the image for the whole clip; heads stay in place. "
+                     "The set and every object stay exactly the same; nobody else appears.")
+        else:
+            o.append("Nobody in the frame for the whole clip; the place and every object stay exactly the same.")
+        o.append("Action: " + s["gestes"])
+        if reps:
+            parleurs = []
+            for r in reps:
+                if r[2] not in parleurs:
+                    parleurs.append(r[2])
+            lignes = []
+            for i, (a, b, k, ton, txt) in enumerate(reps):
+                qui = self.et(k)
+                verbe = "says" if i == 0 else "then replies"
+                lignes.append(f"{qui} {verbe}, {ton}, in {self.langue} with {self.accent}: \"{txt}\"")
+            o.append("Dialogue, on screen, lip-synced, each line spoken once, fluently: " + " ".join(lignes)
+                     + (" Only the speaker's lips move; the listener keeps lips closed." if len(persos) > 1 else "")
+                     + f" Speech starts right away and ends by {reps[-1][1]} s; after that every mouth stays closed.")
+            o.append("Voices: " + " ".join(f"{self.et(k)}: {self.P[k]['voix']}." for k in parleurs))
+        else:
+            o.append("Silence: nobody speaks" + (", every mouth stays closed." if persos else "."))
+        if s.get("emotions"):
+            o.append("Emotions: " + " ".join(f"{k.capitalize()}: {v}" for k, v in s["emotions"].items()))
+        o.append("Last frame: " + s["fin"])
+        o.append(f"Sound: {s['son']}. No music, no subtitles, no narrator.")
+        return "\n".join(o) + "\n"
+
     # ---------------------------------------------------------- EN-TÊTE D'UN LOT (Muse)
     def entete_lot(self, lot):
         nb = len(lot)
@@ -339,6 +381,15 @@ def main():
     ecrire("2-IMAGES-A-FAIRE.txt", "\n".join(I))
 
     for li, lot in enumerate(LOTS, 1):
+        if pr.moteur == "omni":
+            T = [f"LOT {li} — {len(lot)} vidéos à faire UNE PAR UNE dans Google Flow (Omni Flash), {pr.format}, 10 s.",
+                 "Pour chaque vidéo : nouvelle génération, image de départ = l'image indiquée, puis coller le bloc.", ""]
+            for i, s in enumerate(lot, 1):
+                T += ["#" * 78, f"#####  VIDÉO {i}/{len(lot)} — {s['id']}  —  IMAGE DE DÉPART : LOT-{li}/{i}-{s['id']}.png",
+                      f"#####  À enregistrer : LOT-{li}/{i}-{s['id']}.mp4", "#" * 78, "", pr.clip_omni(s), ""]
+            ecrire(f"LOT-{li}/PROMPTS-OMNI-LOT-{li}.txt", "\n".join(T))
+            print(f"LOT-{li} : {len(lot)} plans (Omni), {len(' '.join(T).split())} mots")
+            continue
         T = [pr.entete_lot(lot), ""]
         for i, s in enumerate(lot, 1):
             T += [f"========== VIDEO {i} OF {len(lot)} — IMAGE {i} ({s['id']}) ==========", "", pr.clip(s), ""]
