@@ -1,0 +1,245 @@
+I am sending you 6 images and 6 video prompts. Please generate 6 SEPARATE videos, one video per image, in this order. Each video starts from its own image as its first frame and follows only its own prompt. The images are:
+- image 1, A1-25: close-up of the older woman on the bench, passing on her mother's words.
+- image 2, A1-26: close-up of the young woman on the bench, smiling through her tears.
+- image 3, A1-27: the two women on the bench at sunset, reconciled, the indigo cloth on the young woman's lap.
+- image 4, A1-28: the mother wraps the indigo cloth around her daughter's shoulders, silent.
+- image 5, A1-29: close-up insert: the blue enamel teapot and two small tea glasses on a metal tray, in the sunset light.
+- image 6, A1-30: the two women seen from behind, side by side on the bench, facing the last light of the sunset.
+Video 1 uses only image 1, video 2 uses only image 2, and so on until video 6. Each video is 10 seconds, 16:9 HORIZONTAL, in the style of its image. When a prompt has dialogue, it is in French with a light Senegalese accent; when a prompt says SILENCE, nobody speaks in that video. No music in any video. RULES FOR ALL VIDEOS: each video stays in the set of its own image from the first to the last frame, with the same walls, objects and light, in one fixed shot with no cut and no zoom; every line is spoken fluently, once, with no stutter and no repeated word; every face stays the face of its image; nothing is added, nothing appears and nothing disappears; no object moves unless the prompt says so; nothing enters the frame from its edges.
+VOICE CAST OF THIS FILM, the same voice for each person in every video (each person has a different voice; never a default voice): THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA): a woman's voice of 60, LOW and warm pitch, velvety and slightly husky timbre, SLOW pace with short pauses, calm and dignified authority, a light Senegalese accent, she breathes in slowly before speaking. THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA): a woman's voice of 30, MEDIUM-HIGH pitch, clear and slightly breathy timbre, FAST pace, soft and nervous, a light Senegalese accent mixed with Parisian French, her sentences rise slightly at the end.
+
+========== VIDEO 1 OF 6 — IMAGE 1 (A1-25) ==========
+
+ANIMATE THE ATTACHED IMAGE A1-25: it is the FIRST FRAME of the video. Photorealistic cinematic drama film, real humans, 35 mm film look, exactly the realistic style of the image, 16:9 HORIZONTAL, 10 seconds, one single uninterrupted take.
+
+THE FACES COME FROM THE IMAGE: every person keeps exactly the face, the age, the body, the hair, the clothes and the accessories that this person has in the attached image, from the first frame to the last frame. The room, the light and every object stay exactly as they are in the attached image. The attached image is more important than any other instruction.
+
+CAST, CLOSED: exactly 1 named person, the ones already in the image: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA). The background stays empty of people. Each person has exactly two hands and two arms.
+
+OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the sand-coloured wall and the mango leaves, softly blurred behind her. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
+
+FRAME EDGES, LOCKED for the whole 10 seconds: the bottom edge cuts at her shoulders; the left and right edges are the blurred background. Nothing enters the frame from any edge: no foot, no hand, no head, no object, no person.
+
+THE SET IS LOCKED FOR THE WHOLE 10 SECONDS: the background is exactly the background of the attached image from the first frame to the last frame: the same walls, the same colours, the same doors and windows, the same light and the same shadows, in the same places. The camera keeps this exact framing: one fixed shot, no cut to a closer shot, no zoom in, no zoom out, no pan, no reframing on a face. The frame at 9.9 seconds shows the same place, from the same angle, as the frame at 0.0 seconds.
+
+PLACES AND HEADS, LOCKED: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA): close-up, head and shoulders, sitting on the bench, her face three-quarter towards the camera and turned to the RIGHT towards Mariama, who is out of the frame. Each person keeps this exact place, this body position and this head orientation for the whole clip; feet stay still; heads stay turned the same way; every gaze stays on the other person or down.
+
+THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA) SPEAKS FROM THE VERY FIRST FRAME, ON SCREEN: at 0.0 seconds AWA's mouth is already open on the first word; voice and lips start at the same instant. It is dialogue acted on screen, the voice coming from the visible moving lips, never a narrator's voice.
+
+VOICES, ONE PRECISE VOICE PER PERSON (this film has many different voices; never use a default or generic voice): THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA) speaks with her own voice, always the same in every video of this film: a woman's voice of 60, LOW and warm pitch, velvety and slightly husky timbre, SLOW pace with short pauses, calm and dignified authority, a light Senegalese accent, she breathes in slowly before speaking. Awa's voice is low, slow and velvety; it never sounds like Mariama's higher, faster, breathy voice. Each voice comes only from its own person's mouth. If two people speak in this clip, their two voices are clearly different in pitch, texture and speed: nobody could mistake one for the other.
+
+SMOOTH, FLUENT SPEECH: each sentence is spoken in one smooth, continuous flow, at a natural calm speed, like a professional actor: clear articulation, every word pronounced ONCE, fully and cleanly, from the first word to the last word. The speech flows without any stutter, stammer, repeated syllable, repeated word, false start, hesitation sound or mumbling. The lips move in perfect sync with each word.
+
+DIALOGUE, WORD FOR WORD: everyone speaks FRENCH with a light Senegalese accent. There are exactly 1 spoken sentence in this clip, each one said once by its owner, and nothing else is said.
+SENTENCE 1, owner AWA, [0-8 s]: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA) says, slow, warm, wise, from AWA's own moving mouth: « Ta grand-mère disait qu'un tissu ne se coud jamais en une fois, mais point par point. »
+
+WHICH MOUTH MOVES, SECOND BY SECOND: from 0 s to 8 s: ONLY AWA's mouth moves and AWA's voice is heard.
+
+ONE SPEAKER ONLY: AWA is the only person who speaks in this clip, once; no other voice, no answer, no echo.
+
+EMOTIONS, LOCKED PER PERSON from the first frame to the last frame: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA): warm and wise, a soft smile: DRY eyes. Each person keeps their own emotion; the feelings of one person stay with that person.
+
+WHAT MOVES: only Awa's mouth moves, as written; at 8.5 seconds she nods once, slowly. Heads stay in the same position: only the eyes, the mouths and the hands move. Everything else stays still.
+
+NOTHING NEW APPEARS: from the first frame to the last frame, no new person, no passer-by, no extra hand, no new object, no animal and no vehicle enters the frame; nothing appears out of nowhere and nothing disappears. There is no cut, no change of scene, no jump to another place or another person, no zoom: the whole clip is the attached first image coming to life, and only the movements written in WHAT MOVES happen.
+
+AFTER THE LAST SENTENCE (from 8 s to 10 s): every mouth stays closed and still; nobody speaks again, nobody repeats a word; the faces keep the same expression, calmly breathing, in the same place, in the same set.
+
+THE LAST IMAGE at 10 seconds: Awa in close-up, mouth closed, smiling softly. The last seconds are the same shot as the first second, with the same framing and the same set, until the very end.
+
+CAMERA: 16:9 close-up of Awa, head and shoulders, in the golden light, the wall softly blurred behind her. The camera stays perfectly still for the whole 10 seconds, like a photograph on a tripod: the same distance, the same angle and the same framing from the first frame to the last frame, in one single take. Real-time speed, natural human movements.
+
+SOUND: the courtyard ambience, very low; the voices are clear and in front.
+
+FINAL CHECK before delivering: exactly 1 named person, with the faces of the attached first image; the same outfits and accessories from start to end; every object of the inventory present once, in its place; each sentence said word for word, once, by its owner only, lips moving from the first frame; each voice matches its own VOICES description (age, pitch, texture, speed), and two people never share the same voice; one still camera, one single take, the same place and the same people from start to end, nothing new appearing.
+
+
+========== VIDEO 2 OF 6 — IMAGE 2 (A1-26) ==========
+
+ANIMATE THE ATTACHED IMAGE A1-26: it is the FIRST FRAME of the video. Photorealistic cinematic drama film, real humans, 35 mm film look, exactly the realistic style of the image, 16:9 HORIZONTAL, 10 seconds, one single uninterrupted take.
+
+THE FACES COME FROM THE IMAGE: every person keeps exactly the face, the age, the body, the hair, the clothes and the accessories that this person has in the attached image, from the first frame to the last frame. The room, the light and every object stay exactly as they are in the attached image. The attached image is more important than any other instruction.
+
+CAST, CLOSED: exactly 1 named person, the ones already in the image: THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA). The background stays empty of people. Each person has exactly two hands and two arms.
+
+OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the sand-coloured wall and the mango leaves, softly blurred behind her. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
+
+FRAME EDGES, LOCKED for the whole 10 seconds: the bottom edge cuts at her shoulders; the left and right edges are the blurred background. Nothing enters the frame from any edge: no foot, no hand, no head, no object, no person.
+
+THE SET IS LOCKED FOR THE WHOLE 10 SECONDS: the background is exactly the background of the attached image from the first frame to the last frame: the same walls, the same colours, the same doors and windows, the same light and the same shadows, in the same places. The camera keeps this exact framing: one fixed shot, no cut to a closer shot, no zoom in, no zoom out, no pan, no reframing on a face. The frame at 9.9 seconds shows the same place, from the same angle, as the frame at 0.0 seconds.
+
+PLACES AND HEADS, LOCKED: THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA): close-up, head and shoulders, sitting on the bench, her face three-quarter towards the camera and turned to the LEFT towards Awa, who is out of the frame. Each person keeps this exact place, this body position and this head orientation for the whole clip; feet stay still; heads stay turned the same way; every gaze stays on the other person or down.
+
+THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA) SPEAKS FROM THE VERY FIRST FRAME, ON SCREEN: at 0.0 seconds MARIAMA's mouth is already open on the first word; voice and lips start at the same instant. It is dialogue acted on screen, the voice coming from the visible moving lips, never a narrator's voice.
+
+VOICES, ONE PRECISE VOICE PER PERSON (this film has many different voices; never use a default or generic voice): THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA) speaks with her own voice, always the same in every video of this film: a woman's voice of 30, MEDIUM-HIGH pitch, clear and slightly breathy timbre, FAST pace, soft and nervous, a light Senegalese accent mixed with Parisian French, her sentences rise slightly at the end. Mariama's voice is higher, faster and breathier; it never sounds like Awa's low, slow, velvety voice. Each voice comes only from its own person's mouth. If two people speak in this clip, their two voices are clearly different in pitch, texture and speed: nobody could mistake one for the other.
+
+SMOOTH, FLUENT SPEECH: each sentence is spoken in one smooth, continuous flow, at a natural calm speed, like a professional actor: clear articulation, every word pronounced ONCE, fully and cleanly, from the first word to the last word. The speech flows without any stutter, stammer, repeated syllable, repeated word, false start, hesitation sound or mumbling. The lips move in perfect sync with each word.
+
+DIALOGUE, WORD FOR WORD: everyone speaks FRENCH with a light Senegalese accent. There are exactly 1 spoken sentence in this clip, each one said once by its owner, and nothing else is said.
+SENTENCE 1, owner MARIAMA, [0-6.5 s]: THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA) says, fast, soft, a little laugh in the voice, from MARIAMA's own moving mouth: « Alors apprends-moi à coudre, maman, je veux rester un peu ici avec toi. »
+
+WHICH MOUTH MOVES, SECOND BY SECOND: from 0 s to 6.5 s: ONLY MARIAMA's mouth moves and MARIAMA's voice is heard.
+
+ONE SPEAKER ONLY: MARIAMA is the only person who speaks in this clip, once; no other voice, no answer, no echo.
+
+EMOTIONS, LOCKED PER PERSON from the first frame to the last frame: THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA): relieved, smiling, the dried trace of a tear on her right cheek. Each person keeps their own emotion; the feelings of one person stay with that person.
+
+WHAT MOVES: only Mariama's mouth moves, as written; at 7 seconds she smiles widely, eyes shining. Heads stay in the same position: only the eyes, the mouths and the hands move. Everything else stays still.
+
+NOTHING NEW APPEARS: from the first frame to the last frame, no new person, no passer-by, no extra hand, no new object, no animal and no vehicle enters the frame; nothing appears out of nowhere and nothing disappears. There is no cut, no change of scene, no jump to another place or another person, no zoom: the whole clip is the attached first image coming to life, and only the movements written in WHAT MOVES happen.
+
+AFTER THE LAST SENTENCE (from 6.5 s to 10 s): every mouth stays closed and still; nobody speaks again, nobody repeats a word; the faces keep the same expression, calmly breathing, in the same place, in the same set.
+
+THE LAST IMAGE at 10 seconds: Mariama in close-up, mouth closed, smiling. The last seconds are the same shot as the first second, with the same framing and the same set, until the very end.
+
+CAMERA: 16:9 close-up of Mariama, head and shoulders, in the golden light, the wall softly blurred behind her. The camera stays perfectly still for the whole 10 seconds, like a photograph on a tripod: the same distance, the same angle and the same framing from the first frame to the last frame, in one single take. Real-time speed, natural human movements.
+
+SOUND: the courtyard ambience, very low; the voices are clear and in front.
+
+FINAL CHECK before delivering: exactly 1 named person, with the faces of the attached first image; the same outfits and accessories from start to end; every object of the inventory present once, in its place; each sentence said word for word, once, by its owner only, lips moving from the first frame; each voice matches its own VOICES description (age, pitch, texture, speed), and two people never share the same voice; one still camera, one single take, the same place and the same people from start to end, nothing new appearing.
+
+
+========== VIDEO 3 OF 6 — IMAGE 3 (A1-27) ==========
+
+ANIMATE THE ATTACHED IMAGE A1-27: it is the FIRST FRAME of the video. Photorealistic cinematic drama film, real humans, 35 mm film look, exactly the realistic style of the image, 16:9 HORIZONTAL, 10 seconds, one single uninterrupted take.
+
+THE FACES COME FROM THE IMAGE: every person keeps exactly the face, the age, the body, the hair, the clothes and the accessories that this person has in the attached image, from the first frame to the last frame. The room, the light and every object stay exactly as they are in the attached image. The attached image is more important than any other instruction.
+
+CAST, CLOSED: exactly 2 named people, the ones already in the image: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA), THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA). The background stays empty of people. Each person has exactly two hands and two arms.
+
+OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the big mango tree on the left; the low wooden bench in the centre; the low wooden stool in front of the bench; the small metal tray with the blue enamel teapot and two small tea glasses on the stool; the green metal door in the back wall on the right; the old folded indigo-blue cloth with white embroidery on Mariama's lap. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
+
+FRAME EDGES, LOCKED for the whole 10 seconds: the bottom edge cuts both women at the knees, the stool and its tray in the foreground; the left edge is the mango tree trunk; the right edge is the sand-coloured wall. Nothing enters the frame from any edge: no foot, no hand, no head, no object, no person.
+
+THE SET IS LOCKED FOR THE WHOLE 10 SECONDS: the background is exactly the background of the attached image from the first frame to the last frame: the same walls, the same colours, the same doors and windows, the same light and the same shadows, in the same places. The camera keeps this exact framing: one fixed shot, no cut to a closer shot, no zoom in, no zoom out, no pan, no reframing on a face. The frame at 9.9 seconds shows the same place, from the same angle, as the frame at 0.0 seconds.
+
+PLACES AND HEADS, LOCKED: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA): sits on the bench on the LEFT, seen from the knees up, her face three-quarter towards the camera and towards Mariama. THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA): sits on the bench on the RIGHT, seen from the knees up, her face three-quarter towards the camera and towards Awa. Each person keeps this exact place, this body position and this head orientation for the whole clip; feet stay still; heads stay turned the same way; every gaze stays on the other person or down.
+
+THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA) SPEAKS FROM THE VERY FIRST FRAME, ON SCREEN: at 0.0 seconds AWA's mouth is already open on the first word; voice and lips start at the same instant. It is dialogue acted on screen, the voice coming from the visible moving lips, never a narrator's voice.
+
+VOICES, ONE PRECISE VOICE PER PERSON (this film has many different voices; never use a default or generic voice): THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA) speaks with her own voice, always the same in every video of this film: a woman's voice of 60, LOW and warm pitch, velvety and slightly husky timbre, SLOW pace with short pauses, calm and dignified authority, a light Senegalese accent, she breathes in slowly before speaking. THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA) speaks with her own voice, always the same in every video of this film: a woman's voice of 30, MEDIUM-HIGH pitch, clear and slightly breathy timbre, FAST pace, soft and nervous, a light Senegalese accent mixed with Parisian French, her sentences rise slightly at the end. Awa's voice is low, slow and velvety; it never sounds like Mariama's higher, faster, breathy voice. Mariama's voice is higher, faster and breathier; it never sounds like Awa's low, slow, velvety voice. Each voice comes only from its own person's mouth. If two people speak in this clip, their two voices are clearly different in pitch, texture and speed: nobody could mistake one for the other.
+
+SMOOTH, FLUENT SPEECH: each sentence is spoken in one smooth, continuous flow, at a natural calm speed, like a professional actor: clear articulation, every word pronounced ONCE, fully and cleanly, from the first word to the last word. The speech flows without any stutter, stammer, repeated syllable, repeated word, false start, hesitation sound or mumbling. The lips move in perfect sync with each word.
+
+DIALOGUE, WORD FOR WORD: everyone speaks FRENCH with a light Senegalese accent. There are exactly 2 spoken sentences in this clip, each one said once by its owner, and nothing else is said.
+SENTENCE 1, owner AWA, [0-4 s]: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA) says, slow, teasing, warm, from AWA's own moving mouth: « La boutique a besoin de toi, tu sais. »
+SENTENCE 2, owner MARIAMA, [5.5-9 s]: THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA) says, soft, moved, from MARIAMA's own moving mouth: « Et moi, j'ai besoin de ma mère. »
+
+WHICH MOUTH MOVES, SECOND BY SECOND: from 0 s to 4 s: ONLY AWA's mouth moves and AWA's voice is heard; MARIAMA's lips stay pressed together and still. from 5.5 s to 9 s: ONLY MARIAMA's mouth moves and MARIAMA's voice is heard; AWA's lips stay pressed together and still.
+
+TURN-TAKING, STRICT ORDER: first AWA says SENTENCE 1 completely, alone, from AWA's own lips, while MARIAMA stays silent with closed lips. Then one second of silence where every mouth is closed. Then MARIAMA says SENTENCE 2 completely, alone, from MARIAMA's own lips, while AWA stays silent with closed lips. AWA never says SENTENCE 2; MARIAMA never says SENTENCE 1; nobody repeats, finishes or echoes the other person's sentence; the two voices never overlap.
+
+WHILE LISTENING: THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA), while the other speaks: from 0 to 5 seconds she listens with her lips pressed together, smiling. THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA), while the other speaks: from 5.5 to 10 seconds she listens with her lips pressed together, moved.
+
+EMOTIONS, LOCKED PER PERSON from the first frame to the last frame: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA): warm, happy: DRY eyes. THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA): happy and moved: DRY eyes. Each person keeps their own emotion; the feelings of one person stay with that person.
+
+WHAT MOVES: only one mouth at a time, as written; both keep their hands on their laps. Heads stay in the same position: only the eyes, the mouths and the hands move. Everything else stays still.
+
+NOTHING NEW APPEARS: from the first frame to the last frame, no new person, no passer-by, no extra hand, no new object, no animal and no vehicle enters the frame; nothing appears out of nowhere and nothing disappears. There is no cut, no change of scene, no jump to another place or another person, no zoom: the whole clip is the attached first image coming to life, and only the movements written in WHAT MOVES happen.
+
+AFTER THE LAST SENTENCE (from 9 s to 10 s): every mouth stays closed and still; nobody speaks again, nobody repeats a word; the faces keep the same expression, calmly breathing, in the same place, in the same set.
+
+THE LAST IMAGE at 10 seconds: Awa on the left and Mariama on the right, mouths closed, smiling at each other. The last seconds are the same shot as the first second, with the same framing and the same set, until the very end.
+
+CAMERA: 16:9 medium two-shot at eye level, Awa on the left of the bench, Mariama on the right. The camera stays perfectly still for the whole 10 seconds, like a photograph on a tripod: the same distance, the same angle and the same framing from the first frame to the last frame, in one single take. Real-time speed, natural human movements.
+
+SOUND: a courtyard at sunset: birds in the mango tree, children playing far away, a light wind; the voices are clear and in front.
+
+FINAL CHECK before delivering: exactly 2 named people, with the faces of the attached first image; the same outfits and accessories from start to end; every object of the inventory present once, in its place; each sentence said word for word, once, by its owner only, lips moving from the first frame; each voice matches its own VOICES description (age, pitch, texture, speed), and two people never share the same voice; one still camera, one single take, the same place and the same people from start to end, nothing new appearing.
+
+
+========== VIDEO 4 OF 6 — IMAGE 4 (A1-28) ==========
+
+ANIMATE THE ATTACHED IMAGE A1-28: it is the FIRST FRAME of the video. Photorealistic cinematic drama film, real humans, 35 mm film look, exactly the realistic style of the image, 16:9 HORIZONTAL, 10 seconds, one single uninterrupted take.
+
+THE FACES COME FROM THE IMAGE: every person keeps exactly the face, the age, the body, the hair, the clothes and the accessories that this person has in the attached image, from the first frame to the last frame. The room, the light and every object stay exactly as they are in the attached image. The attached image is more important than any other instruction.
+
+CAST, CLOSED: exactly 2 named people, the ones already in the image: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA), THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA). The background stays empty of people. Each person has exactly two hands and two arms.
+
+OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the big mango tree on the left; the low wooden bench in the centre; the low wooden stool in front of the bench; the small metal tray with the blue enamel teapot and two small tea glasses on the stool; the green metal door in the back wall on the right; the old indigo-blue cloth with white embroidery, unfolded in Awa's hands. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
+
+FRAME EDGES, LOCKED for the whole 10 seconds: the bottom edge cuts both women at the knees, the stool and its tray in the foreground; the left edge is the mango tree trunk; the right edge is the sand-coloured wall. Nothing enters the frame from any edge: no foot, no hand, no head, no object, no person.
+
+THE SET IS LOCKED FOR THE WHOLE 10 SECONDS: the background is exactly the background of the attached image from the first frame to the last frame: the same walls, the same colours, the same doors and windows, the same light and the same shadows, in the same places. The camera keeps this exact framing: one fixed shot, no cut to a closer shot, no zoom in, no zoom out, no pan, no reframing on a face. The frame at 9.9 seconds shows the same place, from the same angle, as the frame at 0.0 seconds.
+
+PLACES AND HEADS, LOCKED: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA): sits on the bench on the LEFT, seen from the knees up, her face three-quarter towards the camera and towards Mariama. THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA): sits on the bench on the RIGHT, seen from the knees up, her face three-quarter towards the camera and towards Awa. Each person keeps this exact place, this body position and this head orientation for the whole clip; feet stay still; heads stay turned the same way; every gaze stays on the other person or down.
+
+SILENCE: nobody speaks in this clip. Every mouth stays closed for the whole 10 seconds; there is no dialogue, no voice and no narrator; the only sound is the ambient sound written below.
+
+EMOTIONS, LOCKED PER PERSON from the first frame to the last frame: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA): tender, peaceful: DRY eyes. THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA): peaceful, eyes half closed: DRY eyes. Each person keeps their own emotion; the feelings of one person stay with that person.
+
+WHAT MOVES: from 1 to 6 seconds Awa slowly lays the unfolded indigo cloth over Mariama's shoulders; from 6 to 10 seconds Awa's left hand rests on Mariama's shoulder; heads stay still. Heads stay in the same position: only the eyes, the mouths and the hands move. Everything else stays still.
+
+NOTHING NEW APPEARS: from the first frame to the last frame, no new person, no passer-by, no extra hand, no new object, no animal and no vehicle enters the frame; nothing appears out of nowhere and nothing disappears. There is no cut, no change of scene, no jump to another place or another person, no zoom: the whole clip is the attached first image coming to life, and only the movements written in WHAT MOVES happen.
+
+THE LAST IMAGE at 10 seconds: Mariama with the indigo cloth on her shoulders, Awa's hand on her shoulder, both mouths closed, smiling. The last seconds are the same shot as the first second, with the same framing and the same set, until the very end.
+
+CAMERA: 16:9 medium two-shot at eye level, Awa on the left of the bench, Mariama on the right. The camera stays perfectly still for the whole 10 seconds, like a photograph on a tripod: the same distance, the same angle and the same framing from the first frame to the last frame, in one single take. Real-time speed, natural human movements.
+
+SOUND: only the courtyard at sunset, birds, the soft rustle of cloth. No music.
+
+FINAL CHECK before delivering: exactly 2 named people, with the faces of the attached first image; the same outfits and accessories from start to end; every object of the inventory present once, in its place; no voice at all, every mouth closed; one still camera, one single take, the same place and the same people from start to end, nothing new appearing.
+
+
+========== VIDEO 5 OF 6 — IMAGE 5 (A1-29) ==========
+
+ANIMATE THE ATTACHED IMAGE A1-29: it is the FIRST FRAME of the video. Photorealistic cinematic drama film, real humans, 35 mm film look, exactly the realistic style of the image, 16:9 HORIZONTAL, 10 seconds, one single uninterrupted take.
+
+THE FACES COME FROM THE IMAGE: every person keeps exactly the face, the age, the body, the hair, the clothes and the accessories that this person has in the attached image, from the first frame to the last frame. The room, the light and every object stay exactly as they are in the attached image. The attached image is more important than any other instruction.
+
+CAST: NOBODY. There is no person, no face and no hand in the whole clip; the place stays empty of people from the first to the last frame.
+
+OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the small metal tray with the blue enamel teapot and two small tea glasses, filling the frame; the low wooden stool under the tray. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
+
+FRAME EDGES, LOCKED for the whole 10 seconds: the tray fills the frame; the background is the softly blurred courtyard. Nothing enters the frame from any edge: no foot, no hand, no head, no object, no person.
+
+THE SET IS LOCKED FOR THE WHOLE 10 SECONDS: the background is exactly the background of the attached image from the first frame to the last frame: the same walls, the same colours, the same doors and windows, the same light and the same shadows, in the same places. The camera keeps this exact framing: one fixed shot, no cut to a closer shot, no zoom in, no zoom out, no pan, no reframing on a face. The frame at 9.9 seconds shows the same place, from the same angle, as the frame at 0.0 seconds.
+
+SILENCE: nobody speaks in this clip. there is no dialogue, no voice and no narrator; the only sound is the ambient sound written below.
+
+WHAT MOVES: a thin line of steam rises from the teapot spout for the whole 10 seconds; the golden light slowly fades a little. Everything else stays still.
+
+NOTHING NEW APPEARS: from the first frame to the last frame, no new person, no passer-by, no extra hand, no new object, no animal and no vehicle enters the frame; nothing appears out of nowhere and nothing disappears. There is no cut, no change of scene, no jump to another place or another person, no zoom: the whole clip is the attached first image coming to life, and only the movements written in WHAT MOVES happen.
+
+THE LAST IMAGE at 10 seconds: the teapot and the two glasses, the steam rising. The last seconds are the same shot as the first second, with the same framing and the same set, until the very end.
+
+CAMERA: 16:9 close-up insert of the tea tray, low angle, golden sunset light. The camera stays perfectly still for the whole 10 seconds, like a photograph on a tripod: the same distance, the same angle and the same framing from the first frame to the last frame, in one single take. Real-time speed, natural human movements.
+
+SOUND: only the courtyard ambience, very low, birds. No music.
+
+FINAL CHECK before delivering: nobody in the image; every object of the inventory present once, in its place; no voice at all, every mouth closed; one still camera, one single take, the same place and the same people from start to end, nothing new appearing.
+
+
+========== VIDEO 6 OF 6 — IMAGE 6 (A1-30) ==========
+
+ANIMATE THE ATTACHED IMAGE A1-30: it is the FIRST FRAME of the video. Photorealistic cinematic drama film, real humans, 35 mm film look, exactly the realistic style of the image, 16:9 HORIZONTAL, 10 seconds, one single uninterrupted take.
+
+THE FACES COME FROM THE IMAGE: every person keeps exactly the face, the age, the body, the hair, the clothes and the accessories that this person has in the attached image, from the first frame to the last frame. The room, the light and every object stay exactly as they are in the attached image. The attached image is more important than any other instruction.
+
+CAST, CLOSED: exactly 2 named people, the ones already in the image: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA), THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA). The background stays empty of people. Each person has exactly two hands and two arms.
+
+OBJECTS, CLOSED INVENTORY, the ONLY objects in the frame, each one ONCE, in its exact place from the first frame to the last frame: the low wooden bench; the big mango tree on the left; the sand-coloured back wall with the green metal door; the indigo-blue cloth with white embroidery over Mariama's shoulders. These are the only objects in the frame. Each one keeps its place, its size, its colour and its number. Nobody touches any object except what is written in WHAT MOVES; no object slides, falls, rolls, opens, changes or appears by itself; nothing new is placed in anyone's hands.
+
+FRAME EDGES, LOCKED for the whole 10 seconds: the bottom edge is the sandy ground behind the bench; the left edge is the mango tree; the right edge is the wall. Nothing enters the frame from any edge: no foot, no hand, no head, no object, no person.
+
+THE SET IS LOCKED FOR THE WHOLE 10 SECONDS: the background is exactly the background of the attached image from the first frame to the last frame: the same walls, the same colours, the same doors and windows, the same light and the same shadows, in the same places. The camera keeps this exact framing: one fixed shot, no cut to a closer shot, no zoom in, no zoom out, no pan, no reframing on a face. The frame at 9.9 seconds shows the same place, from the same angle, as the frame at 0.0 seconds.
+
+PLACES AND HEADS, LOCKED: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA): sits on the bench on the LEFT, seen from behind, her yellow headscarf visible, her face NOT visible. THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA): sits on the bench on the RIGHT, seen from behind, the indigo cloth on her shoulders, her face NOT visible. Each person keeps this exact place, this body position and this head orientation for the whole clip; feet stay still; heads stay turned the same way; every gaze stays on the other person or down.
+
+SILENCE: nobody speaks in this clip. Every mouth stays closed for the whole 10 seconds; there is no dialogue, no voice and no narrator; the only sound is the ambient sound written below.
+
+EMOTIONS, LOCKED PER PERSON from the first frame to the last frame: THE OLDER WOMAN IN THE YELLOW HEADSCARF (AWA): peaceful. THE YOUNG WOMAN IN THE BEIGE TRENCH COAT (MARIAMA): peaceful. Each person keeps their own emotion; the feelings of one person stay with that person.
+
+WHAT MOVES: from 3 to 6 seconds Mariama slowly leans her head on Awa's shoulder; from 6 to 10 seconds they stay still, breathing; the mango leaves move gently. Heads stay in the same position: only the eyes, the mouths and the hands move. Everything else stays still.
+
+NOTHING NEW APPEARS: from the first frame to the last frame, no new person, no passer-by, no extra hand, no new object, no animal and no vehicle enters the frame; nothing appears out of nowhere and nothing disappears. There is no cut, no change of scene, no jump to another place or another person, no zoom: the whole clip is the attached first image coming to life, and only the movements written in WHAT MOVES happen.
+
+THE LAST IMAGE at 10 seconds: the two women from behind, Mariama's head on Awa's shoulder, in the last sunset light. The last seconds are the same shot as the first second, with the same framing and the same set, until the very end.
+
+CAMERA: 16:9 wide shot from behind the bench at eye level, the two women in the centre, the mango tree on the left. The camera stays perfectly still for the whole 10 seconds, like a photograph on a tripod: the same distance, the same angle and the same framing from the first frame to the last frame, in one single take. Real-time speed, natural human movements.
+
+SOUND: only the courtyard at the end of the day: birds settling, a far-away call to prayer, a light wind. No music.
+
+FINAL CHECK before delivering: exactly 2 named people, with the faces of the attached first image; the same outfits and accessories from start to end; every object of the inventory present once, in its place; no voice at all, every mouth closed; one still camera, one single take, the same place and the same people from start to end, nothing new appearing.
+
