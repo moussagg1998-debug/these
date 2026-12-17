@@ -50,6 +50,11 @@ class Projet:
         self.langue = j.get("langue", "French")
         self.accent = j.get("accent", "a natural accent")
         self.style = j.get("style", "realiste")
+        self.format = j.get("format", "16:9")
+        assert self.format in ("16:9", "9:16"), "format = 16:9 ou 9:16"
+        self.vertical = self.format == "9:16"
+        self.F = "9:16 VERTICAL portrait (phone screen, TikTok)" if self.vertical else "16:9 HORIZONTAL"
+        self.F_FR = "9:16 PORTRAIT (vertical, TikTok)" if self.vertical else "16:9 PAYSAGE"
         assert self.style in STYLE_IMAGE, "style = realiste ou 3d"
 
     # ---------------------------------------------------------- aides
@@ -85,7 +90,7 @@ class Projet:
 
     def decor(self, nom):
         d = self.D[nom]
-        return (STYLE_IMAGE[self.style] + " EMPTY film set, 16:9 horizontal landscape, nobody in the frame, wide establishing view at eye level. "
+        return (STYLE_IMAGE[self.style] + " EMPTY film set, " + ("9:16 VERTICAL portrait image, tall framing showing the set from floor to ceiling" if self.vertical else "16:9 horizontal landscape") + ", nobody in the frame, wide establishing view at eye level. "
                 + d["texte"] + " Light: " + d["lumiere"] + ". Every object named here is clearly visible, once, in its place.")
 
     # ---------------------------------------------------------- IMAGE DE DÉPART (ChatGPT)
@@ -101,7 +106,7 @@ class Projet:
         if not d.get("sans_image"):
             ch.append(f"REFERENCES/{s['lieu']}.png")
         charger = ", ".join(ch) if ch else "rien"
-        t = STYLE_IMAGE[self.style] + " Film still, HORIZONTAL 16:9 landscape. "
+        t = STYLE_IMAGE[self.style] + " Film still, " + self.F + ". "
         if s.get("base"):
             t += (f"This image is the next shot of the attached image {s['base']}: the same place, the same light, the same clothes, the same "
                   f"objects and the same faces, seen from the framing written below. ")
@@ -147,7 +152,7 @@ class Projet:
         objets = list(s.get("decor_objets", d["objets"])) + list(s.get("tenus", []))
         o = []
         o.append(f"ANIMATE THE ATTACHED IMAGE {s['id']}: it is the FIRST FRAME of the video. {STYLE_VIDEO[self.style]}, "
-                 "16:9 HORIZONTAL, 10 seconds, one single uninterrupted take.")
+                 f"{self.F}, 10 seconds, one single uninterrupted take.")
         o.append("THE FACES COME FROM THE IMAGE: every person keeps exactly the face, the age, the body, the hair, the clothes and the accessories "
                  "that this person has in the attached image, from the first frame to the last frame. The room, the light and every object stay "
                  "exactly as they are in the attached image. The attached image is more important than any other instruction.")
@@ -260,7 +265,7 @@ class Projet:
              "Each video starts from its own image as its first frame and follows only its own prompt. The images are:"]
         for i, s in enumerate(lot, 1):
             L.append(f"- image {i}, {s['id']}: {s['description']}")
-        L.append(f"Video 1 uses only image 1, video 2 uses only image 2, and so on until video {nb}. Each video is 10 seconds, 16:9 HORIZONTAL, "
+        L.append(f"Video 1 uses only image 1, video 2 uses only image 2, and so on until video {nb}. Each video is 10 seconds, {self.F}, "
                  f"in the style of its image. When a prompt has dialogue, it is in {self.langue} with {self.accent}; when a prompt says SILENCE, "
                  "nobody speaks in that video. No music in any video. RULES FOR ALL VIDEOS: each video stays in the set of its own image from the "
                  "first to the last frame, with the same walls, objects and light, in one fixed shot with no cut and no zoom; every line is spoken "
@@ -308,7 +313,7 @@ def main():
 
     titre = j.get("titre", "FILM")
     R = [f"RÉFÉRENCES — « {titre} »",
-         "Images 16:9 PAYSAGE, à enregistrer dans REFERENCES/ sous le nom indiqué (PNG), DANS L'ORDRE, AVANT les images de départ.",
+         "Feuilles de personnages en 16:9 PAYSAGE, décors en " + pr.F_FR + ", à enregistrer dans REFERENCES/ sous le nom indiqué (PNG), DANS L'ORDRE, AVANT les images de départ.",
          "Après les feuilles : découper le haut de chaque feuille (les 4 visages) → REFERENCES/<NOM>-VISAGE.png.", ""]
     n = 0
     for k, p in pr.P.items():
@@ -322,7 +327,7 @@ def main():
     ecrire("1-REFERENCES-A-FAIRE.txt", "\n".join(R))
 
     I = [f"IMAGES DE DÉPART — « {titre} » — {len(S)} images",
-         "16:9 PAYSAGE, PNG. Chaque image s'enregistre dans le dossier de SON LOT, au nom indiqué (le chiffre devant = l'ordre dans le lot).",
+         pr.F_FR + ", PNG. Chaque image s'enregistre dans le dossier de SON LOT, au nom indiqué (le chiffre devant = l'ordre dans le lot).",
          "Les faire DANS L'ORDRE : certaines chargent une image faite juste avant (même scène, autre cadrage).",
          "Contrôle avant d'enregistrer : visages = feuilles (même âge), bon nombre de personnes, bouches FERMÉES, personne ne regarde",
          "la caméra, objets à leur place et une seule fois.", ""]

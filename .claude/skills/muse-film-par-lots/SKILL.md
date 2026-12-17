@@ -1,6 +1,6 @@
 ---
 name: muse-film-par-lots
-description: Tourner un film (drama 16:9, dialogues, personnages récurrents) avec MUSE (le générateur vidéo de Meta AI) par LOTS DE 6 vidéos, chacune partie d'une IMAGE DE DÉPART faite dans ChatGPT. Utilise ce skill dès que l'utilisateur parle de Muse, de lots, de prompts Muse, d'images de départ, de feuilles de personnages, de clips de 10 s qui parlent, ou veut faire un film / une série IA avec des visages qui restent les mêmes. Couvre : références, images de départ, prompts de lot, contrôle des clips reçus, règles de montage.
+description: Tourner un film (drama 16:9 ou 9:16 vertical TikTok, dialogues, personnages récurrents) avec MUSE (le générateur vidéo de Meta AI) par LOTS DE 6 vidéos, chacune partie d'une IMAGE DE DÉPART faite dans ChatGPT. Utilise ce skill dès que l'utilisateur parle de Muse, de lots, de prompts Muse, d'images de départ, de feuilles de personnages, de clips de 10 s qui parlent, ou veut faire un film / une série IA avec des visages qui restent les mêmes. Couvre : références, images de départ, prompts de lot, contrôle des clips reçus, règles de montage.
 ---
 
 # Tourner un film avec Muse, par lots de 6
@@ -36,6 +36,7 @@ Toi (Claude) tu écris tout, tu contrôles tout. L'utilisateur fait seulement le
 ### 1. La fiche du film
 Avec l'utilisateur : l'histoire, les personnages, les décors, le découpage en actes.
 Pour chaque personnage, remplis tous les champs (voir `exemple/projet-exemple.json`) :
+- `format` (dans le projet) : `"16:9"` (défaut) ou `"9:16"` pour TikTok / Reels / Shorts.
 - `etiquette` : ce qu'on VOIT, en anglais, en majuscules, avec le prénom entre parenthèses :
   « THE WOMAN IN THE YELLOW HEADSCARF (AWA) ». Muse suit mieux une étiquette visuelle qu'un prénom.
 - `visage` trait par trait, avec **un signe distinctif placé à gauche ou à droite** (grain de

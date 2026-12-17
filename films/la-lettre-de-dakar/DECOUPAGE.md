@@ -1,66 +1,71 @@
-# LA LETTRE DE DAKAR — découpage (30 plans de 10 s, 5 lots Muse)
+# LA LETTRE DE DAKAR — série TikTok 9:16, 5 épisodes
+
+Un épisode = un lot Muse (dossier SERIE/LOT-n) = 6 plans de 10 s ≈ 50 s monté.
 
 
-## LOT 1
+## ÉPISODE 1 — Le retour  (SERIE/LOT-1)
 
-- **A1-01** · RUE · personne — an empty sandy street in Dakar at dawn, the front of a small fabric shop with a blue sign « TISSUS AWA ».
-- **A1-02** · BOUTIQUE · AWA — in a fabric shop, an older woman in a yellow headscarf folds a fabric behind the counter, alone.
-- **A1-03** · RUE · MARIAMA — a young woman in a beige trench coat walks to the shop door, pulling a black suitcase, holding a white envelope.
-- **A1-04** · BOUTIQUE · AWA — close-up of the older woman in the yellow headscarf behind the counter, looking up, surprised.
-- **A1-05** · BOUTIQUE · AWA, MARIAMA — in the fabric shop, the older woman behind the counter on the left faces the young woman in the trench coat with her suitcase, near the door on the right.
+- **E1-01** · RUE · MARIAMA — vertical close-up of a young woman in a beige trench coat in a Dakar street, in front of a fabric shop, whispering to herself.
+  - MARIAMA (0–6.5 s) : « Si maman apprend la vérité, elle ne me pardonnera jamais. »
+- **E1-02** · BOUTIQUE · AWA — in a fabric shop, an older woman in a yellow headscarf folds a green fabric behind the counter, alone.
+- **E1-03** · RUE · MARIAMA — a young woman in a beige trench coat walks to the fabric shop door, pulling a black suitcase, a white envelope in her hand.
+- **E1-04** · BOUTIQUE · AWA, MARIAMA — the older woman behind the counter on the left faces the young woman in the trench coat on the right, in the fabric shop.
   - AWA (0–4.5 s) : « Mariama, tu ne m'as même pas dit que tu rentrais ? »
   - MARIAMA (5.5–9.5 s) : « Je voulais te faire une surprise, maman. »
-- **A1-06** · BOUTIQUE · MARIAMA — close-up of the young woman in the beige trench coat near the door, smiling too hard.
-  - MARIAMA (0–7 s) : « Paris me manquait moins que toi, alors j'ai pris le premier avion sans réfléchir. »
-
-## LOT 2
-
-- **A1-07** · BOUTIQUE · AWA — close-up of the older woman in the yellow headscarf behind the counter, not fooled.
+- **E1-05** · BOUTIQUE · AWA — vertical close-up of the older woman in the yellow headscarf, not fooled.
   - AWA (0–7.5 s) : « Personne ne prend le premier avion sans raison, ma fille, et je te connais par cœur. »
-- **A1-08** · BOUTIQUE · MARIAMA — close-up insert: a young woman's hand slides a white envelope into the pocket of her beige trench coat.
-- **A1-09** · BOUTIQUE · AWA, MARIAMA — the two women face each other across the shop, the young one pretends everything is fine.
-  - MARIAMA (0–4.5 s) : « Tout va bien à Paris, mon travail se passe très bien. »
-  - AWA (5.5–9.5 s) : « Alors pourquoi tes mains tremblent comme ça ? »
-- **A1-10** · BOUTIQUE · MARIAMA — close-up of the young woman in the trench coat, silent, holding back tears.
-- **A1-11** · BOUTIQUE · AWA — close-up insert: an older woman's hands with a gold bracelet unfold an old indigo cloth with white embroidery on the counter.
-- **A1-12** · BOUTIQUE · AWA — close-up of the older woman in the yellow headscarf, speaking of her own mother.
-  - AWA (0–8 s) : « Ta grand-mère a cousu ce tissu le jour où elle a tout perdu, sans jamais baisser la tête. »
+- **E1-06** · BOUTIQUE · personne — CLIFFHANGER insert: a white envelope stamped « CONFIDENTIEL » lies on the shop floor.
 
-## LOT 3
+## ÉPISODE 2 — Le mensonge  (SERIE/LOT-2)
 
-- **A1-13** · BOUTIQUE · AWA, MARIAMA — the young woman, now at the counter, faces her mother; the indigo cloth lies between them.
-  - MARIAMA (0–4.5 s) : « Maman, il faut que je te dise quelque chose. »
-  - AWA (5.5–9.5 s) : « Pas ici, ce soir, dans la cour. »
-- **A1-14** · BOUTIQUE · AWA, MARIAMA — close-up insert: the older woman's hand with a gold bracelet covers the young woman's hand on the indigo cloth.
-- **A1-15** · COUR · personne — the empty courtyard of a Dakar family house at sunset, a mango tree, a bench, a teapot on a stool.
-- **A1-16** · COUR · AWA — the older woman in the yellow headscarf sits alone on the bench at sunset, the indigo cloth on her lap, waiting.
-- **A1-17** · COUR · AWA, MARIAMA — the two women sit side by side on the bench at sunset; the young one holds out a white envelope to her mother.
+- **E2-01** · BOUTIQUE · AWA — vertical close-up of the older woman holding up a white envelope stamped « CONFIDENTIEL ».
+  - AWA (0–7 s) : « C'est quoi, cette lettre que tu caches depuis que tu es entrée ? »
+- **E2-02** · BOUTIQUE · MARIAMA — vertical close-up of the young woman in the trench coat, lying with a smile.
+  - MARIAMA (0–6 s) : « Ce n'est rien, maman, juste des papiers de l'administration. »
+- **E2-03** · BOUTIQUE · AWA, MARIAMA — insert: a young hand snatches the white envelope from an older hand with a gold bracelet, above the counter.
+- **E2-04** · BOUTIQUE · AWA, MARIAMA — the two women face each other across the counter; the young one hides the envelope in her trench coat.
+  - AWA (0–4.5 s) : « Alors pourquoi tes mains tremblent comme ça ? »
+  - MARIAMA (5.5–9.5 s) : « Maman, il faut que je te dise quelque chose. »
+- **E2-05** · BOUTIQUE · AWA — vertical close-up of the older woman, protective and firm.
+  - AWA (0–7 s) : « Pas ici, ce soir, dans la cour, quand la boutique sera fermée. »
+- **E2-06** · BOUTIQUE · MARIAMA — CLIFFHANGER: vertical close-up of the young woman, alone, whispering to herself, a tear in her eye.
+  - MARIAMA (0–4.5 s) : « Elle ne sait pas encore le pire. »
+
+## ÉPISODE 3 — L'aveu  (SERIE/LOT-3)
+
+- **E3-01** · COUR · AWA, MARIAMA — at sunset, the two women sit side by side on a bench in a courtyard; the young one holds out a white envelope.
   - MARIAMA (0–7 s) : « Ils m'ont renvoyée il y a trois mois, et je n'ai jamais osé te le dire. »
-- **A1-18** · COUR · AWA — close-up insert: an older woman's hands with a gold bracelet hold an unfolded letter titled « LETTRE DE LICENCIEMENT ».
-
-## LOT 4
-
-- **A1-19** · COUR · AWA — close-up of the older woman on the bench at sunset, hurt.
+- **E3-02** · COUR · AWA — insert: older hands with a gold bracelet hold an unfolded letter titled « LETTRE DE LICENCIEMENT ».
+- **E3-03** · COUR · AWA — vertical close-up of the older woman on the bench at sunset, hurt.
   - AWA (0–7.5 s) : « Trois mois de silence, et moi qui disais à tout le quartier que tu réussissais. »
-- **A1-20** · COUR · MARIAMA — close-up of the young woman on the bench at sunset, ashamed.
+- **E3-04** · COUR · MARIAMA — vertical close-up of the young woman on the bench at sunset, ashamed.
   - MARIAMA (0–6 s) : « J'avais honte, maman, je ne voulais pas revenir les mains vides. »
-- **A1-21** · COUR · AWA, MARIAMA — the two women on the bench at sunset; the mother asks what really hurts.
-  - AWA (0–5 s) : « Tu crois que c'est ton travail qui me fait mal ? »
-  - MARIAMA (6–9.5 s) : « Alors dis-moi ce qui te fait mal. »
-- **A1-22** · COUR · AWA — close-up of the older woman on the bench at sunset, tender, tears in her eyes.
-  - AWA (0–8 s) : « Ce qui me fait mal, c'est que tu aies porté ça toute seule, si loin de moi. »
-- **A1-23** · COUR · MARIAMA — close-up of the young woman on the bench, silent, a tear rolls down her cheek.
-- **A1-24** · COUR · AWA, MARIAMA — close-up insert: the older woman's hands with a gold bracelet lay the indigo cloth over the young woman's hands.
+- **E3-05** · COUR · AWA, MARIAMA — the two women on the bench at sunset; the mother asks about the money.
+  - AWA (0–4.5 s) : « Et l'argent que tu m'envoyais chaque mois, il venait d'où ? »
+  - MARIAMA (5.5–9.5 s) : « Il faut que tu saches la vérité sur cet argent. »
+- **E3-06** · COUR · AWA — CLIFFHANGER: vertical close-up of the older woman, silent, her face hardening.
 
-## LOT 5
+## ÉPISODE 4 — L'argent  (SERIE/LOT-4)
 
-- **A1-25** · COUR · AWA — close-up of the older woman on the bench, passing on her mother's words.
+- **E4-01** · COUR · MARIAMA — vertical close-up of the young woman on the bench, confessing, tears in her eyes.
+  - MARIAMA (0–6.5 s) : « Je l'ai emprunté, maman, pour que tu ne t'inquiètes jamais pour moi. »
+- **E4-02** · COUR · AWA — vertical close-up of the older woman, silent, stunned.
+- **E4-03** · COUR · AWA, MARIAMA — the two women on the bench at sunset; the mother cannot believe it.
+  - AWA (0–4.5 s) : « Tu crois vraiment que j'avais besoin de cet argent ? »
+  - MARIAMA (5.5–9.5 s) : « Je voulais que tu sois fière de moi. »
+- **E4-04** · COUR · AWA — vertical close-up of the older woman, a mysterious soft smile.
+  - AWA (0–6.5 s) : « Regarde ce que ta grand-mère m'a appris à faire avec ce tissu. »
+- **E4-05** · COUR · AWA — insert: older hands with a gold bracelet untie the knot of an indigo-blue embroidered cloth bundle on her lap.
+- **E4-06** · COUR · AWA — CLIFFHANGER insert: the indigo cloth lies open on the lap, revealing a thick stack of CFA franc banknotes tied with string.
+
+## ÉPISODE 5 — Point par point  (SERIE/LOT-5)
+
+- **E5-01** · COUR · AWA — vertical close-up of the older woman, revealing her secret, tears in her eyes.
+  - AWA (0–8 s) : « Je n'ai jamais dépensé un seul franc, je gardais tout pour le jour où tu reviendrais. »
+- **E5-02** · COUR · MARIAMA — vertical close-up of the young woman, silent, a tear rolls down her cheek.
+- **E5-03** · COUR · MARIAMA — vertical close-up of the young woman, smiling through her tears, making a promise.
+  - MARIAMA (0–6.5 s) : « Alors on rembourse tout, et j'apprends à coudre ici, avec toi. »
+- **E5-04** · COUR · AWA — vertical close-up of the older woman, passing on her mother's words.
   - AWA (0–8 s) : « Ta grand-mère disait qu'un tissu ne se coud jamais en une fois, mais point par point. »
-- **A1-26** · COUR · MARIAMA — close-up of the young woman on the bench, smiling through her tears.
-  - MARIAMA (0–6.5 s) : « Alors apprends-moi à coudre, maman, je veux rester un peu ici avec toi. »
-- **A1-27** · COUR · AWA, MARIAMA — the two women on the bench at sunset, reconciled, the indigo cloth on the young woman's lap.
-  - AWA (0–4 s) : « La boutique a besoin de toi, tu sais. »
-  - MARIAMA (5.5–9 s) : « Et moi, j'ai besoin de ma mère. »
-- **A1-28** · COUR · AWA, MARIAMA — the mother wraps the indigo cloth around her daughter's shoulders, silent.
-- **A1-29** · COUR · personne — close-up insert: the blue enamel teapot and two small tea glasses on a metal tray, in the sunset light.
-- **A1-30** · COUR · AWA, MARIAMA — the two women seen from behind, side by side on the bench, facing the last light of the sunset.
+- **E5-05** · COUR · AWA, MARIAMA — on the bench at sunset, the mother lays the embroidered indigo cloth over her daughter's shoulders.
+- **E5-06** · COUR · AWA, MARIAMA — FINAL: the two women seen from behind on the bench, facing the last light of the sunset.
