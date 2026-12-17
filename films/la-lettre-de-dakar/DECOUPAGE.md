@@ -5,11 +5,11 @@ Un épisode = un lot Muse (dossier SERIE/LOT-n) = 6 plans de 10 s ≈ 50 s mont�
 
 ## ÉPISODE 1 — Le retour  (SERIE/LOT-1)
 
-- **E1-01** · RUE · MARIAMA — vertical close-up of a young woman in a beige trench coat in a Dakar street, in front of a fabric shop, whispering to herself.
+- **E1-01** · RUE · MARIAMA — vertical close-up of a young woman in a pink hijab and a long beige abaya in a Dakar street, in front of a fabric shop, whispering to herself.
   - MARIAMA (0–6.5 s) : « Si maman apprend la vérité, elle ne me pardonnera jamais. »
 - **E1-02** · BOUTIQUE · AWA — in a fabric shop, an older woman in a yellow headscarf folds a green fabric behind the counter, alone.
-- **E1-03** · RUE · MARIAMA — a young woman in a beige trench coat walks to the fabric shop door, pulling a black suitcase, a white envelope in her hand.
-- **E1-04** · BOUTIQUE · AWA, MARIAMA — the older woman behind the counter on the left faces the young woman in the trench coat on the right, in the fabric shop.
+- **E1-03** · RUE · MARIAMA — a young woman in a pink hijab and a long beige abaya walks to the fabric shop door, pulling a black suitcase, a white envelope in her hand.
+- **E1-04** · BOUTIQUE · AWA, MARIAMA — the older woman behind the counter on the left faces the young woman in the pink hijab on the right, in the fabric shop.
   - AWA (0–4.5 s) : « Mariama, tu ne m'as même pas dit que tu rentrais ? »
   - MARIAMA (5.5–9.5 s) : « Je voulais te faire une surprise, maman. »
 - **E1-05** · BOUTIQUE · AWA — vertical close-up of the older woman in the yellow headscarf, not fooled.
@@ -20,10 +20,10 @@ Un épisode = un lot Muse (dossier SERIE/LOT-n) = 6 plans de 10 s ≈ 50 s mont�
 
 - **E2-01** · BOUTIQUE · AWA — vertical close-up of the older woman holding up a white envelope stamped « CONFIDENTIEL ».
   - AWA (0–7 s) : « C'est quoi, cette lettre que tu caches depuis que tu es entrée ? »
-- **E2-02** · BOUTIQUE · MARIAMA — vertical close-up of the young woman in the trench coat, lying with a smile.
+- **E2-02** · BOUTIQUE · MARIAMA — vertical close-up of the young woman in the pink hijab, lying with a smile.
   - MARIAMA (0–6 s) : « Ce n'est rien, maman, juste des papiers de l'administration. »
 - **E2-03** · BOUTIQUE · AWA, MARIAMA — insert: a young hand snatches the white envelope from an older hand with a gold bracelet, above the counter.
-- **E2-04** · BOUTIQUE · AWA, MARIAMA — the two women face each other across the counter; the young one hides the envelope in her trench coat.
+- **E2-04** · BOUTIQUE · AWA, MARIAMA — the two women face each other across the counter; the young one hides the envelope in the pocket of her abaya.
   - AWA (0–4.5 s) : « Alors pourquoi tes mains tremblent comme ça ? »
   - MARIAMA (5.5–9.5 s) : « Maman, il faut que je te dise quelque chose. »
 - **E2-05** · BOUTIQUE · AWA — vertical close-up of the older woman, protective and firm.

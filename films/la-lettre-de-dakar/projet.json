@@ -28,11 +28,11 @@
    "image": "MARIAMA-J1",
    "age": 30,
    "pronom": "her",
-   "etiquette": "THE YOUNG WOMAN IN THE PINK HEADSCARF AND BEIGE TRENCH COAT (MARIAMA)",
+   "etiquette": "THE YOUNG WOMAN IN THE PINK HIJAB (MARIAMA)",
    "visage": "a beautiful 30-year-old Senegalese woman, clearly Awa's daughter: dark brown skin, a slim oval face, the same high cheekbones as her mother, large dark almond eyes with tired shadows under them, a small straight nose, full lips, a small pale scar through her LEFT eyebrow; slim and tall",
-   "cheveux": "her hair and her ears fully covered by a soft dusty-pink headscarf, smoothly wrapped around her head and tied at the back of her neck, modern Parisian style; no hair is visible at all, from any angle",
-   "tenue": "a light beige trench coat worn open over a plain white t-shirt, dark blue jeans, white sneakers",
-   "objet": "a thin silver necklace",
+   "cheveux": "a soft dusty-pink hijab in light matte jersey, wrapped neatly around her face: it covers ALL her hair, her ears, her neck and falls over her chest and shoulders; only her face is visible, framed by the fabric in a smooth oval; a modern, elegant hijabi style; no hair and no neck visible, from any angle",
+   "tenue": "a long, loose, plain beige abaya with long wide sleeves down to the wrists and two side pockets, reaching her ankles, worn over a long cream dress; white sneakers; modest and elegant",
+   "objet": "a thin silver bracelet on her RIGHT wrist and a small silver brooch pinning the hijab at the side of her LEFT temple",
    "voix": "a woman's voice of 30, MEDIUM-HIGH pitch, clear and slightly breathy timbre, FAST pace, soft and nervous, a light Senegalese accent mixed with Parisian French, her sentences rise slightly at the end",
    "contraste": "Mariama's voice is higher, faster and breathier; it never sounds like Awa's low, slow, velvety voice."
   }
@@ -74,7 +74,7 @@
   {
    "id": "E1-01",
    "lieu": "RUE",
-   "description": "vertical close-up of a young woman in a beige trench coat in a Dakar street, in front of a fabric shop, whispering to herself.",
+   "description": "vertical close-up of a young woman in a pink hijab and a long beige abaya in a Dakar street, in front of a fabric shop, whispering to herself.",
    "persos": [
     "MARIAMA"
    ],
@@ -127,7 +127,7 @@
   {
    "id": "E1-03",
    "lieu": "RUE",
-   "description": "a young woman in a beige trench coat walks to the fabric shop door, pulling a black suitcase, a white envelope in her hand.",
+   "description": "a young woman in a pink hijab and a long beige abaya walks to the fabric shop door, pulling a black suitcase, a white envelope in her hand.",
    "persos": [
     "MARIAMA"
    ],
@@ -154,7 +154,7 @@
    "id": "E1-04",
    "lieu": "BOUTIQUE",
    "base": "E1-02",
-   "description": "the older woman behind the counter on the left faces the young woman in the trench coat on the right, in the fabric shop.",
+   "description": "the older woman behind the counter on the left faces the young woman in the pink hijab on the right, in the fabric shop.",
    "persos": [
     "AWA",
     "MARIAMA"
@@ -287,7 +287,7 @@
    "id": "E2-02",
    "lieu": "BOUTIQUE",
    "base": "E1-04",
-   "description": "vertical close-up of the young woman in the trench coat, lying with a smile.",
+   "description": "vertical close-up of the young woman in the pink hijab, lying with a smile.",
    "persos": [
     "MARIAMA"
    ],
@@ -326,7 +326,7 @@
    ],
    "places": {
     "AWA": "only her RIGHT hand is visible, coming from the left edge, holding the envelope above the counter; the thin gold bracelet is on her other wrist, out of the frame.",
-    "MARIAMA": "only her RIGHT hand is visible, coming from the right edge, with the beige trench-coat sleeve."
+    "MARIAMA": "only her RIGHT hand is visible, coming from the right edge, with the long loose beige abaya sleeve."
    },
    "decor_objets": [
     "the wooden counter at the bottom of the frame"
@@ -344,7 +344,7 @@
    "id": "E2-04",
    "lieu": "BOUTIQUE",
    "base": "E1-04",
-   "description": "the two women face each other across the counter; the young one hides the envelope in her trench coat.",
+   "description": "the two women face each other across the counter; the young one hides the envelope in the pocket of her abaya.",
    "persos": [
     "AWA",
     "MARIAMA"
@@ -372,14 +372,14 @@
     ]
    ],
    "ecoute": {
-    "MARIAMA": "from 0 to 5 seconds she listens with her lips pressed together, both hands in her coat pockets.",
+    "MARIAMA": "from 0 to 5 seconds she listens with her lips pressed together, both hands in the side pockets of her abaya.",
     "AWA": "from 5.5 to 10 seconds she listens with her lips pressed together."
    },
    "emotions": {
     "AWA": "worried and tender: DRY eyes.",
     "MARIAMA": "anxious: DRY eyes."
    },
-   "gestes": "only one mouth at a time, as written; Awa keeps her hands on the counter; Mariama keeps her hands in her pockets.",
+   "gestes": "only one mouth at a time, as written; Awa keeps her hands on the counter; Mariama keeps her hands in the side pockets of her abaya.",
    "fin": "Awa on the left, mouth closed; Mariama on the right, mouth closed, eyes down.",
    "son": "a small fabric shop in the morning: quiet street sounds through the open door, a rooster far away, the soft hum of the fan"
   },
@@ -1003,7 +1003,7 @@
    ],
    "places": {
     "AWA": "sits on the bench on the LEFT, seen from behind, her yellow headscarf visible, her face NOT visible.",
-    "MARIAMA": "sits on the bench on the RIGHT, seen from behind, her pink headscarf visible, the indigo cloth on her shoulders, her face NOT visible."
+    "MARIAMA": "sits on the bench on the RIGHT, seen from behind, her pink hijab visible, falling over her shoulders and back, the indigo cloth on her shoulders, her face NOT visible."
    },
    "decor_objets": [
     "the low wooden bench",

@@ -31,7 +31,7 @@ CUB = "the top edge is just above her headscarf; the bottom edge cuts at her sho
 def say(t0, t1, k, ton, txt): return [t0, t1, k, ton, txt]
 
 # ======== ÉPISODE 1 — LE RETOUR
-p(1, id="E1-01", lieu="RUE", description="vertical close-up of a young woman in a beige trench coat in a Dakar street, in front of a fabric shop, whispering to herself.",
+p(1, id="E1-01", lieu="RUE", description="vertical close-up of a young woman in a pink hijab and a long beige abaya in a Dakar street, in front of a fabric shop, whispering to herself.",
   persos=[M], places={M: cu(M, "R").replace("turned to the LEFT towards Awa, who is out of the frame", "looking at the shop door on the left, out of the frame")},
   decor_objets=BLUR["R"], cadre=cuc(M, "R"), bords=CUB,
   repliques=[say(0, 6.5, M, "a fast, scared whisper to herself", "Si maman apprend la vérité, elle ne me pardonnera jamais.")],
@@ -44,7 +44,7 @@ p(1, id="E1-02", lieu="BOUTIQUE", description="in a fabric shop, an older woman 
   emotions={A: "calm, concentrated, peaceful: DRY eyes."},
   gestes="from 0 to 8 seconds Awa slowly folds the green fabric in two, then in two again, and smooths it with both hands; at 8 seconds she places it flat on the counter.",
   fin="Awa behind the counter, hands flat on the folded fabric, eyes down.", son=shop)
-p(1, id="E1-03", lieu="RUE", description="a young woman in a beige trench coat walks to the fabric shop door, pulling a black suitcase, a white envelope in her hand.",
+p(1, id="E1-03", lieu="RUE", description="a young woman in a pink hijab and a long beige abaya walks to the fabric shop door, pulling a black suitcase, a white envelope in her hand.",
   persos=[M], libre=True, places={M: "at the first frame she is in the lower part of the frame, seen full length from head to feet, walking towards the shop door at the top centre, seen in three-quarter back view."},
   tenus=["a small black suitcase on wheels, its handle in Mariama's LEFT hand", ENV + " in Mariama's RIGHT hand"],
   cadre="9:16 vertical wide shot at eye level of the shop front, the blue sign at the top, the open door in the centre, Mariama in front",
@@ -53,7 +53,7 @@ p(1, id="E1-03", lieu="RUE", description="a young woman in a beige trench coat w
   emotions={M: "nervous: DRY eyes."},
   gestes="from 0 to 7 seconds Mariama walks slowly towards the door, pulling the suitcase; at 7 seconds she stops in front of the step; until 10 seconds she stays still, breathing.",
   fin="Mariama standing still in front of the shop step, suitcase beside her, envelope in her right hand.", son="the morning street: suitcase wheels rolling on the sand, a rooster, a light wind")
-p(1, id="E1-04", lieu="BOUTIQUE", base="E1-02", description="the older woman behind the counter on the left faces the young woman in the trench coat on the right, in the fabric shop.",
+p(1, id="E1-04", lieu="BOUTIQUE", base="E1-02", description="the older woman behind the counter on the left faces the young woman in the pink hijab on the right, in the fabric shop.",
   persos=[A, M], places={A: LB, M: RB}, tenus=[ENV + " in Mariama's RIGHT hand, held low"], cadre=TWO_B, bords=B2,
   repliques=[say(0, 4.5, A, "slow, surprised, a little hurt", "Mariama, tu ne m'as même pas dit que tu rentrais ?"), say(5.5, 9.5, M, "fast, soft, forcing a smile", "Je voulais te faire une surprise, maman.")],
   ecoute={M: "from 0 to 5 seconds she listens with her lips pressed together.", A: "from 5.5 to 10 seconds she listens with her lips pressed together, her hands flat on the counter."},
@@ -80,23 +80,23 @@ p(2, id="E2-01", lieu="BOUTIQUE", base="E1-05", description="vertical close-up o
   repliques=[say(0, 7, A, "slow, low, suspicious", "C'est quoi, cette lettre que tu caches depuis que tu es entrée ?")],
   emotions={A: "suspicious and worried: DRY eyes."}, gestes="only Awa's mouth moves, as written; the hand holding the envelope stays still.",
   fin="Awa in close-up, mouth closed, the envelope next to her face.", son="the same shop ambience, very low")
-p(2, id="E2-02", lieu="BOUTIQUE", base="E1-04", description="vertical close-up of the young woman in the trench coat, lying with a smile.",
+p(2, id="E2-02", lieu="BOUTIQUE", base="E1-04", description="vertical close-up of the young woman in the pink hijab, lying with a smile.",
   persos=[M], places={M: cu(M, "B")}, decor_objets=BLUR["B"], cadre=cuc(M, "B"), bords=CUB,
   repliques=[say(0, 6, M, "fast, too light, a nervous little laugh", "Ce n'est rien, maman, juste des papiers de l'administration.")],
   emotions={M: "lying, nervous: DRY eyes."}, gestes="only Mariama's mouth moves, as written; at 7 seconds her smile fades and she swallows.",
   fin="Mariama in close-up, mouth closed, the smile gone.", son="the same shop ambience, very low")
 p(2, id="E2-03", lieu="BOUTIQUE", base="E1-04", description="insert: a young hand snatches the white envelope from an older hand with a gold bracelet, above the counter.",
-  persos=[A, M], places={A: "only her RIGHT hand is visible, coming from the left edge, holding the envelope above the counter; the thin gold bracelet is on her other wrist, out of the frame.", M: "only her RIGHT hand is visible, coming from the right edge, with the beige trench-coat sleeve."},
+  persos=[A, M], places={A: "only her RIGHT hand is visible, coming from the left edge, holding the envelope above the counter; the thin gold bracelet is on her other wrist, out of the frame.", M: "only her RIGHT hand is visible, coming from the right edge, with the long loose beige abaya sleeve."},
   decor_objets=["the wooden counter at the bottom of the frame"], tenus=[ENV + ", held in Awa's hand at the first frame"],
   cadre="9:16 vertical close-up insert of the hands above the counter", regard="Only the two hands are visible: no face, no body.",
   gestes="from 1 to 3 seconds Mariama's hand grabs the envelope and pulls it quickly out of Awa's fingers; from 3 to 5 seconds Mariama's hand leaves by the right edge with the envelope; from 5 to 10 seconds Awa's empty hand stays still, open.",
   fin="Awa's empty hand, open, above the counter.", son="the shop ambience, the sharp sound of paper pulled")
-p(2, id="E2-04", lieu="BOUTIQUE", base="E1-04", description="the two women face each other across the counter; the young one hides the envelope in her trench coat.",
+p(2, id="E2-04", lieu="BOUTIQUE", base="E1-04", description="the two women face each other across the counter; the young one hides the envelope in the pocket of her abaya.",
   persos=[A, M], places={A: LB, M: RB}, cadre=TWO_B, bords=B2,
   repliques=[say(0, 4.5, A, "slow and soft", "Alors pourquoi tes mains tremblent comme ça ?"), say(5.5, 9.5, M, "fast, almost whispering", "Maman, il faut que je te dise quelque chose.")],
-  ecoute={M: "from 0 to 5 seconds she listens with her lips pressed together, both hands in her coat pockets.", A: "from 5.5 to 10 seconds she listens with her lips pressed together."},
+  ecoute={M: "from 0 to 5 seconds she listens with her lips pressed together, both hands in the side pockets of her abaya.", A: "from 5.5 to 10 seconds she listens with her lips pressed together."},
   emotions={A: "worried and tender: DRY eyes.", M: "anxious: DRY eyes."},
-  gestes="only one mouth at a time, as written; Awa keeps her hands on the counter; Mariama keeps her hands in her pockets.",
+  gestes="only one mouth at a time, as written; Awa keeps her hands on the counter; Mariama keeps her hands in the side pockets of her abaya.",
   fin="Awa on the left, mouth closed; Mariama on the right, mouth closed, eyes down.", son=shop)
 p(2, id="E2-05", lieu="BOUTIQUE", base="E2-01", description="vertical close-up of the older woman, protective and firm.",
   persos=[A], places={A: cu(A, "B")}, decor_objets=BLUR["B"], cadre=cuc(A, "B"), bords=CUB,
