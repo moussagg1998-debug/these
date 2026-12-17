@@ -50,7 +50,7 @@
   },
   "BOUTIQUE": {
    "lumiere": "morning sunlight through the open door on the right, warm and soft",
-   "texte": "Inside a small fabric shop in Dakar: a big dark wooden counter in the centre-left, in front of the shelves, the back wall covered with wooden shelves stacked with folded colourful wax-print fabrics, an old standing fan on the floor at the left, the open wooden door on the right with the sunny sandy street outside, empty of people.",
+   "texte": "Inside a small fabric shop in Dakar: a big worn wooden counter across the foreground, a smaller wooden cabinet against the shelves behind it, the back wall covered with wooden shelves stacked with folded colourful wax-print fabrics, an old standing fan on the floor at the left, the open wooden door on the right with the sunny sandy street outside, empty of people.",
    "objets": [
     "the long wooden counter in the centre",
     "the wooden shelves of folded colourful wax-print fabrics on the back wall",
@@ -116,16 +116,23 @@
     "AWA": "stands behind the counter in the CENTRE, seen from the waist up, her face three-quarter towards the camera, eyes down on the fabric in her hands."
    },
    "tenus": [
-    "a folded green wax-print fabric in Awa's hands"
+    "a long green and yellow wax-print fabric, held in Awa's hands and partly spread on the counter"
    ],
    "cadre": "9:16 vertical medium shot at eye level, Awa behind the counter in the centre, the tall shelves of fabrics behind her",
    "bords": "the top edge is the top of the shelves; the bottom edge cuts her at the waist, on the counter; the left and right edges are the shelves.",
    "emotions": {
     "AWA": "calm, concentrated, peaceful: DRY eyes."
    },
-   "gestes": "from 0 to 8 seconds Awa slowly folds the green fabric in two, then in two again, and smooths it with both hands; at 8 seconds she places it flat on the counter.",
+   "gestes": "from 0 to 8 seconds Awa slowly folds the green fabric in two, then in two again, on the counter, and smooths it with both hands; at 8 seconds she lays it flat on the counter.",
    "fin": "Awa behind the counter, hands flat on the folded fabric, eyes down.",
-   "son": "a small fabric shop in the morning: quiet street sounds through the open door, a rooster far away, the soft hum of the fan"
+   "son": "a small fabric shop in the morning: quiet street sounds through the open door, a rooster far away, the soft hum of the fan",
+   "decor_objets": [
+    "the big worn wooden counter across the foreground",
+    "the small wooden cabinet behind her",
+    "the shelves of folded colourful fabrics behind her",
+    "the old standing fan at the left",
+    "the open door on the right with the sunny street"
+   ]
   },
   {
    "id": "E1-03",
